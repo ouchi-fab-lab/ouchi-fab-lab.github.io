@@ -39,8 +39,8 @@ products:
   - name: Bambu Lab P2S Combo（AMS 2 Pro付き）
     price: "¥116,000前後"
     rating: 4.5
-    spec: "造形256×256×256mm／最大600mm/s・加速度20,000mm/s²／ノズル300℃（硬化鋼）・ベッド110℃／密閉型CoreXY・活性炭フィルター（メーカー公開値）"
-    pros: ["密閉型CoreXYで、PLAからABS・ASA・カーボン入り材料まで対応材料が広い", "多色ユニットAMS 2 Proが付属し、商品ページの表記では最大20色まで拡張できる", "臭いへの対策として活性炭フィルターを搭載（メーカー公開値）。換気が不要になるわけではない"]
+    spec: "造形256×256×256mm／最大600mm/s・加速度20,000mm/s²／ノズル300℃（硬化鋼）・ベッド110℃／密閉型CoreXY・VOCフィルター（カーボン）＋粒子状物質フィルター（メーカー公開値）"
+    pros: ["密閉型CoreXYで、PLAからABS・ASA・カーボン入り材料まで対応材料が広い", "多色ユニットAMS 2 Proが付属し、商品ページの表記では最大20色まで拡張できる", "臭いへの対策としてVOCフィルター（カーボン）＋粒子状物質フィルターを搭載（メーカー公開値）。換気が不要になるわけではない"]
     cons: ["本体だけで14.9kgあり、置き場所に丈夫な台が必要", "PLAだけを単色で使うなら、価格差に見合う場面は少ない"]
     affiliate:
       amazon: "B0FT818HCH"
@@ -126,7 +126,7 @@ flow:
     q4: { q: "主に作りたいものは？", options: [{ label: "小物を単色で", next: r_mini }, { label: "小物を多色で", next: r_minicombo }, { label: "20cmを超えるものも", next: r_a1 }] }
     r_k2: { result: "Creality K2 Pro Combo / K2 Plus Combo", product: [5, 6], text: "300mm角の造形サイズとチャンバー加熱。さらに大きくするなら350mm角のK2 Plus Comboです。" }
     r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 7, text: "密閉型CoreXY・ノズル350℃・4色印刷を7万円前後で両立しています。" }
-    r_p2s: { result: "Bambu Lab P2S Combo", product: 4, text: "密閉型・活性炭フィルター付きで、多色ユニットAMS 2 Proが付属。対応材料が広い1台です。" }
+    r_p2s: { result: "Bambu Lab P2S Combo", product: 4, text: "密閉型・VOC（カーボン）＋粒子状物質フィルター付きで、多色ユニットAMS 2 Proが付属。対応材料が広い1台です。" }
     r_mini: { result: "Bambu Lab A1 mini", product: 1, text: "2万円台後半で、必要になった時点でAMS liteを追加して多色化できます。" }
     r_minicombo: { result: "Bambu Lab A1 mini Combo", product: 2, text: "5万円以下で4色の多色造形まで一度にそろいます。" }
     r_a1: { result: "Bambu Lab A1 / FLASHFORGE Adventurer 5M", product: [3, 8], text: "4万円前後で220〜256mm角。A1は後から多色化でき、Adventurer 5MはCoreXY構造です。" }
