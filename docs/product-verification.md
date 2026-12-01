@@ -1,0 +1,103 @@
+# 商品の検証結果（Amazon.co.jp）
+
+確認方法: アプリ内ブラウザで `https://www.amazon.co.jp/dp/<ASIN>` を開き、`#productTitle`・価格・`#availability`・販売元・カテゴリ（パンくず）を読んだ。ASIN候補は Amazon.co.jp の検索結果から取得（WebSearch の `site:amazon.co.jp` では商品ページが出なかったため）。
+価格は確認時点の表示価格。記事では「¥xx,xxx前後」に丸めて使う。
+
+確認日: 2026-11-30
+
+| 商品名 | 結果 | ASIN | 価格（表示） | 記事での表記 | 販売元 / 在庫 / カテゴリ |
+|---|---|---|---|---|---|
+| Bambu Lab A1 mini | 確認済み | B0CRYJBKQQ | ￥26,980 | ¥27,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 |
+| Bambu Lab A1 mini Combo（AMS lite付き） | 確認済み | B0CRYZWJLG | ￥47,000 | ¥47,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 |
+| Bambu Lab A1 | 確認済み | B0D17TMWFB | ￥43,000 | ¥43,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 |
+| Bambu Lab A1 Combo（AMS lite付き） | 確認済み（記事では未使用） | B0D17V4SKM | ￥93,800 | — | Bambu Japan / 在庫あり。A1単体＋AMS liteとして割高に見えるため記事では扱わず |
+| Bambu Lab P2S | 確認済み（記事では未使用） | B0FT7ZLSSC | ￥79,999 | ¥80,000前後 | Bambu Japan / 「在庫あり」表記なし、カートに入れられ、お届けは12月23日の表示 |
+| Bambu Lab P2S Combo（AMS 2 Pro付き） | 確認済み | B0FT818HCH | ￥115,999 | ¥116,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 |
+| Creality K2 Pro Combo | 確認済み | B0FKBJL9TG | ￥119,900 | ¥120,000前後 | Creality公式ストア / 在庫あり / 3Dプリンタ本体 |
+| Creality K2 Plus Combo | 確認済み | B0DRXKK2N3 | ￥179,900 | ¥180,000前後 | Creality公式ストア / 在庫あり / 3Dプリンタ本体 |
+| ELEGOO Centauri Carbon 2 | 確認済み（記事では未使用） | B0GYYL7PP8 | ￥56,099 | ¥56,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 |
+| ELEGOO Centauri Carbon 2 Combo | 確認済み | B0G52435RH | ￥67,992 | ¥68,000前後 | ELEGOO Official JP / 残り15点 / 3Dプリンタ本体 |
+| FLASHFORGE Adventurer 5M | 確認済み | B0DJGDFFLS | ￥39,999 | ¥40,000前後 | APPLE TREE株式会社（日本正規代理店） / 通常2〜3日以内に発送 / 3Dプリンタ本体 |
+| FLASHFORGE Adventurer 5M（別出品） | 確認済み（記事では未使用） | B0CS9JKL3M | ￥36,999 | — | Voxelab Official JP / 在庫あり。正規代理店の出品を優先 |
+| ANYCUBIC Photon Mono 4 | 確認済み | B0DDXP7XXT | ￥27,999 | ¥28,000前後 | ANYCUBIC JP / 在庫あり / 3Dプリンタ本体 |
+| Bambu Lab PLA ベーシック 1kg ブラック | 確認済み | B0CGR29R63 | ￥2,272 | ¥2,300前後 | Bambu Japan / 在庫あり / 造形材料 › フィラメント素材 |
+| ELEGOO PLA 1kg ホワイト | 確認済み | B0BM4BK4LS | ￥1,579 | ¥1,600前後 | ELEGOO Official JP / 在庫あり / 造形材料 › フィラメント素材 |
+| xTool M2 10W | 確認済み（記事では未使用） | B0GX6DFBCC | ￥106,305 | ¥106,000前後 | xTool Official / 在庫あり / DIY・工具・ガーデン › 切削工具 › フライス盤 |
+| ELEGOO Centauri Carbon（初代） | 未確認 | search | — | — | Amazon.co.jp の検索結果に本体の出品が見つからず（後継の Carbon 2 のみ） |
+| Bambu Lab P1S | 未確認 | search | — | — | 公式サイトの製品・仕様ページが404。記事では扱わず |
+
+## メモ
+- Bambu Lab は Amazon.co.jp で「Bambu Japan」が販売元の出品がある（正規の取り扱いが薄いという懸念は、2026-11-30 時点では当たらなかった）。ただし A1 Combo の価格は単体＋AMS lite に比べて割高に見えるので、扱う前に再確認する。
+- カテゴリ: 3Dプリンター本体は「産業・研究開発用品 › 3Dプリンタ・スキャナ › 3Dプリンタ本体」。フィラメントは同じ配下の「造形材料 › フィラメント素材」。xTool M2 は「DIY・工具・ガーデン」配下で、料率が違う可能性がある。
+
+## 追加検証（2026-12-01・レーザー加工機／PLAフィラメント／乾燥・保管用品）
+
+確認方法は上と同じ（アプリ内ブラウザで `/dp/<ASIN>` を開き、タイトル・価格・在庫・販売元・パンくずを読んだ）。ASIN候補は Amazon.co.jp の検索結果から取得。
+料率は「アソシエイト・プログラム紹介料率表 別紙」（2026-12-01 確認）のカテゴリに当てはめた目安。パンくずと料率表のカテゴリ名が一致しないものは「要確認」。
+
+| 商品名 | 結果 | ASIN | 価格（表示） | 記事での表記 | 販売元 / 在庫 / カテゴリ（パンくず） / 料率の目安 | 使用記事 |
+|---|---|---|---|---|---|---|
+| xTool M2 10W | 確認済み | B0GX6DFBCC | ￥106,305 | ¥106,000前後 | xTool Official / 在庫あり / DIY・工具・ガーデン › 電動工具・エア工具 › 切削工具 › フライス盤 / 工具・機械なら4%（要確認） | home-laser-cutter-comparison |
+| xTool M2 20W | 確認済み | B0GX6QGT64 | ￥149,999 | ¥150,000前後 | xTool Official / 在庫あり / 同上 / 同上 | home-laser-cutter-comparison |
+| Creality Falcon A1 10W | 確認済み | B0DYJDS3G4 | ￥71,399 | ¥71,000前後 | Creality公式ストア / 在庫あり / ホビー › 手芸・画材 › ビーズ・レジン・アクセサリ › エングレービング / 手芸/画材 3% | home-laser-cutter-comparison |
+| Creality Falcon A1C 10W | 確認済み | B0H8Y28448 | ￥63,600 | ¥64,000前後 | Creality公式ストア / 在庫あり / 同上 / 手芸/画材 3% | home-laser-cutter-comparison |
+| xTool F1 Lite | 確認済み | B0FRFP9VW1 | ￥90,340 | ¥90,000前後 | xTool Official / 残り4点 / 同上（エングレービング） / 手芸/画材 3% | home-laser-cutter-comparison |
+| Creality Falcon Pro 10W | 不採用 | — | ￥46,449 | — | 販売元 Amazon Global Store（新規出品者）でメーカー公式でないため扱わず | — |
+| SUNLU PLA 1.75mm 1kg ホワイト | 確認済み | B0GYSBC2VK | ￥1,519 | ¥1,500前後 | ZHUHAI SUNLU INDUSTRIAL CO.,LTD.（メーカー） / 在庫あり / 産業・研究開発用品 › 3Dプリンタ・スキャナ › 造形材料 › フィラメント素材 / 産業・研究開発用品 4% | pla-filament-comparison |
+| ELEGOO PLA 1.75mm 1kg ホワイト | 確認済み（再確認） | B0BM4BK4LS | ￥1,579 | ¥1,600前後 | ELEGOO Official JP / 在庫あり / 同上 / 4% | pla-filament-comparison |
+| ELEGOO PLA Plus 1.75mm 1kg ブラック | 確認済み | B0BM4KWKPF | ￥1,679 | ¥1,700前後 | ELEGOO Official JP / 在庫あり / 同上 / 4%（登録情報の型番 JP-EL-3D-PP01） | pla-filament-comparison |
+| eSUN PLA+ 1.75mm 1kg グレー | 確認済み | B07RSQQSMQ | ￥1,821 | ¥1,800前後 | eSUN JP / 在庫あり / 同上 / 4%。公差は商品名±0.02mm・説明文±0.03mmで表記が割れる | pla-filament-comparison |
+| Bambu Lab PLA ベーシック 1kg スプールなし ジェードホワイト | 確認済み | B0DHJNK98H | ￥1,851 | ¥1,900前後 | Bambu Japan / 在庫あり / 同上 / 4% | pla-filament-comparison |
+| Bambu Lab PLA ベーシック 1kg スプール付き ブラック | 確認済み（再確認） | B0CGR29R63 | ￥2,272 | ¥2,300前後 | Bambu Japan / 在庫あり / 同上 / 4% | pla-filament-comparison |
+| Creality Hyper PLA RFID 1.75mm 1kg ホワイト | 確認済み | B0DHX9HJ25 | ￥2,848 | ¥2,800前後 | Creality公式ストア / 在庫あり / 同上 / 4% | pla-filament-comparison |
+| SUNLU フィラメント乾燥機 S1 Plus 黒色 | 確認済み | B0FBVR7R6F | ￥5,499 | ¥5,500前後 | ZHUHAI SUNLU INDUSTRIAL CO.,LTD. / 在庫あり / 産業・研究開発用品 › 3Dプリンタ・スキャナ › 3Dプリンタパーツ・アクセサリ › 3Dプリンタアクセサリ / 4% | filament-drying-storage |
+| Creality Space Pi V2 フィラメントドライヤー | 確認済み | B0CT59XN7F | ￥7,819 | ¥7,800前後 | Creality-JP / 在庫あり / 同上（3Dプリンタアクセサリ） / 4% | filament-drying-storage |
+| eSUN eBOX Lite ドライボックス | 確認済み | B09QYK1DB2 | ￥5,840 | ¥5,800前後 | eSUN JP / 在庫あり / 造形材料 › フィラメント素材 / 4% | filament-drying-storage |
+| ELEGOO フィラメント真空保存セット 20枚 | 確認済み | B0D871YWJF | ￥2,969 | ¥3,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタアクセサリ / 4% | filament-drying-storage |
+| 坂本石灰工業所 なんでも除湿シリカゲル 20g×20個 | 確認済み（型番なし。メーカー名＋商品名で一致） | B0065C8I2O | ￥768 | ¥770前後 | Amazon.co.jp / 在庫あり / ドラッグストア › 日用品 › 除湿剤・乾燥剤 / ドラッグストア 5% | filament-drying-storage |
+| Polymaker PolyDryer | 不採用 | — | ￥12,098 | — | 販売元 ピーチクローバー（正規代理店か確認できず）。パンくずも造形材料扱い | — |
+
+### メモ（2026-12-01）
+- xTool F1 Lite の安全クラスは情報源で割れる：Amazon.co.jp の販売ページ（販売元 xTool Official）は「レーザークラス1」、xTool 公式サポートの「Safety First」（support.xtool.com/article/1928）は「Class 4」。記事では両方を書き、Class 4 として扱うよう案内した。
+- xTool M2 の販売ページの素材欄に「ビニール」があるが、xTool の安全上の注意は PVC・ビニールを加工しないよう求めている。記事で注意喚起した。
+- Creality Falcon A1 の公式ページは本体寸法が2通り（仕様表 567×468×196mm／本文 447.5×553×200mm）。記事では両方を記載。
+- レーザー加工機はカテゴリが2系統（xTool M2＝DIY・工具・ガーデン、Creality・F1 Lite＝ホビー › 手芸・画材）。料率は手芸/画材が3%、DIY・工具は料率表の「工具・機械」(4%) に当たるかを要確認。
+- Bambu Lab Wiki の電力パラメータ表で AMS 2 Pro の乾燥時 80W、AMS HT 170W（平均か上限かの定義は無記載）。乾燥記事の電気代はこの値で計算。単体乾燥機は平均消費電力の公開が無く試算せず。
+
+## 追加検証（2026-12-01・多色／密閉型／大型／光造形の比較記事）
+
+確認方法: アプリ内ブラウザの専用タブで Amazon.co.jp の商品ページ（/dp/<ASIN>）を読み、#productTitle・価格・#availability・販売元・パンくずを確認。ASIN候補は Amazon.co.jp の検索結果から取得。料率の目安は上の表と同じ考え方（産業・研究開発用品 4%）。
+
+| 商品名 | 結果 | ASIN | 価格（表示） | 記事での表記 | 販売元 / 在庫 / カテゴリ（パンくず） / 料率の目安 | 使用記事 |
+|---|---|---|---|---|---|---|
+| Bambu Lab A1 mini Combo | 確認済み（再確認） | B0CRYZWJLG | ￥47,000 | ¥47,000前後 | Bambu Japan / 在庫あり / 産業・研究開発用品 › 3Dプリンタ・スキャナ › 3Dプリンタ本体 / 4% | multicolor-3d-printer-comparison |
+| Bambu Lab A1 Combo | 確認済み（再確認） | B0D17V4SKM | ￥64,000 | ¥64,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 / 4%。11-30時点の￥93,800から値下がり | multicolor-3d-printer-comparison |
+| Bambu Lab A1 mini（単体） | 確認済み（再確認・価格差の計算用） | B0CRYJBKQQ | ￥26,980 | ¥27,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 / 4% | multicolor（本文・図の価格差のみ） |
+| Bambu Lab A1（単体） | 確認済み（再確認・価格差の計算用） | B0D17TMWFB | ￥43,000 | ¥43,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 / 4% | multicolor（本文・図の価格差のみ） |
+| FLASHFORGE AD5X | 確認済み | B0FC63K6ZQ | ￥59,999 | ¥60,000前後 | APPLE TREE株式会社（日本正規代理店） / 在庫あり / 3Dプリンタ本体 / 4% | multicolor-3d-printer-comparison |
+| ELEGOO Centauri Carbon 2 Combo | 確認済み（再確認） | B0G52435RH | ￥67,992 | ¥68,000前後 | ELEGOO Official JP / 残り15点 / 3Dプリンタ本体 / 4% | multicolor-3d-printer-comparison |
+| Bambu Lab P2S Combo | 確認済み（再確認） | B0FT818HCH | ￥115,999 | ¥116,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 / 4% | multicolor-3d-printer-comparison |
+| Creality K2 Pro Combo | 確認済み（再確認） | B0FKBJL9TG | ￥119,900 | ¥120,000前後 | Creality公式ストア / 在庫あり / 3Dプリンタ本体 / 4% | multicolor / enclosed / large |
+| ELEGOO Centauri Carbon 2 | 確認済み（再確認） | B0GYYL7PP8 | ￥56,099 | ¥56,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 / 4% | enclosed-3d-printer-comparison |
+| Bambu Lab P2S | 確認済み（再確認） | B0FT7ZLSSC | ￥79,999 | ¥80,000前後 | Bambu Japan / 「在庫あり」表記なし（在庫欄が空） / 3Dプリンタ本体 / 4% | enclosed-3d-printer-comparison |
+| FLASHFORGE Adventurer 5M Pro | 確認済み | B0DJGF18XK | ￥89,100 | ¥89,000前後 | APPLE TREE株式会社（日本正規代理店） / 在庫あり / 3Dプリンタ本体 / 4% | enclosed-3d-printer-comparison |
+| ANYCUBIC Kobra S1 Max（単体） | 確認済み | B0GGBJG8Z2 | ￥102,999 | ¥103,000前後 | ANYCUBIC JP / 残り2点 / 3Dプリンタ本体 / 4% | enclosed / large |
+| Creality K2 Plus Combo | 確認済み（再確認） | B0DRXKK2N3 | ￥179,900 | ¥180,000前後 | Creality公式ストア / 在庫あり / 3Dプリンタ本体 / 4% | enclosed / large |
+| ELEGOO Neptune 4 Max | 確認済み | B0CJFQDCN2 | ￥55,993 | ¥56,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 / 4% | large-3d-printer-comparison |
+| ANYCUBIC Kobra 3 Max V2 | 確認済み | B0HDY94GL8 | ￥69,999 | ¥70,000前後 | ANYCUBIC JP / 在庫あり / 3Dプリンタ本体 / 4% | large-3d-printer-comparison |
+| ANYCUBIC Photon Mono 4 | 確認済み（再確認） | B0DDXP7XXT | ￥27,999 | ¥28,000前後 | ANYCUBIC JP / 在庫あり / 3Dプリンタ本体 / 4% | resin-3d-printer-comparison |
+| ELEGOO Mars 5 Ultra | 確認済み | B0D4LZ782C | ￥40,559 | ¥41,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 / 4% | resin-3d-printer-comparison |
+| ELEGOO Saturn 4 Ultra 16K | 確認済み | B0DT99F529 | ￥65,249 | ¥65,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 / 4% | resin-3d-printer-comparison |
+| ANYCUBIC Wash & Cure 3 | 確認済み | B0CGXPDS4T | ￥14,999 | ¥15,000前後 | ANYCUBIC JP / 在庫あり / 3Dプリンタパーツ・アクセサリ › 3Dプリンタアクセサリ / 4% | resin-3d-printer-comparison |
+| ANYCUBIC Wash & Cure 3 Plus | 確認済み | B0CJM4SQMC | ￥24,999 | ¥25,000前後 | ANYCUBIC JP / 在庫あり / 3Dプリンタアクセサリ / 4% | resin-3d-printer-comparison |
+| ANYCUBIC 水洗いレジン 2.0 1kg グレー | 確認済み | B09S3KTTXC | ￥2,899 | ¥2,900前後 | ANYCUBIC JP / 在庫あり / 産業・研究開発用品 › 3Dプリンタ・スキャナ › 造形材料 › 液状素材 / 4%（要確認） | resin-3d-printer-comparison |
+| ELEGOO Mercury Plus 2.0 | 確認済み（記事では未使用） | B086YPT4PR | ￥10,999 | — | ELEGOO Official JP / 在庫あり / 3Dプリンタパーツ・アクセサリ。2020年発売で対応機種の記載が旧機種中心、水洗いレジンの洗浄に不向きと記載があり扱わず | — |
+
+### メモ（2026-12-01・追加分）
+- Kobra 3 Max V2 のノズル最高温度は情報源で割れる：Anycubic 公式ストアの仕様欄は 300°C、Amazon.co.jp の商品名（販売元 ANYCUBIC JP）は 350℃。記事では両方を書き、販売元への確認を案内した。
+- Wash & Cure 3 Plus の洗浄可能サイズは、公式ストア 230×140×260mm、Amazon 商品名 228×128×260mm で表記が割れる。記事では両方を記載。
+- Photon Mono 4 の積層厚は製品ページ 0.03〜0.15mm、公式Wiki 0.01mm〜（既存記事と同じ扱い）。
+- Creality K2 Pro / K2 Plus は公式ストアの仕様欄で内蔵フィルターの種類を確認できず（交換用「K2/K2 Pro/K2 Plus Air Filter」は販売されている）。記事では「仕様欄で確認できず」とした。公式ストアの K2 Pro Combo は「CFS 2」付きのV2表記で、Amazon の出品がどちらの版かは未確認（記事では「CFS」と総称）。
+- Bambu Lab P2S の公式ページは「50℃チャンバー」と表記するが、ヒーターによる能動加熱の記載はない（フラップ制御の空気循環で保温）。記事では能動加熱の機種（K2シリーズ60℃、Kobra S1 Max 65℃）と書き分けた。
+- Anycubic の多色ユニットは公式ストアで ACE 2 Pro に切り替わっている（Kobra S1 Max・Kobra 3 Max V2 とも多色は別売の ACE 2 Pro）。
+- 水洗いレジン 2.0 の公式ページは「洗浄後の水を下水に流さない。日光で硬化させてから固形物として処分」と明記。光造形記事の安全節に反映。
