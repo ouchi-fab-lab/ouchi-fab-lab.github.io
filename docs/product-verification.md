@@ -146,3 +146,33 @@
 ### メモ（2026-12-03）
 - FLASHFORGE Adventurer 5M のベッド最高温度：公式製品ページ（flashforge.com/products/adventurer-5m-3d-printer）の仕様は「Platform Temperature 100ºC」。検索では FLASHFORGE サポートや販売店の資料に 110℃ の表記もあった（サポートページ本体は確認できず）。記事1は100℃とし、他資料に110℃表記がある旨を添えた。既存の home-3d-printer-comparison は100℃、multicolor の AD5X は110℃で、Adventurer 5M の値は既存記事と一致している。
 - Bambu Lab 公式ストアのA1 Combo・A1 mini Combo の個別価格は、ページ上の選択肢から読み取れなかった。
+
+## 記事4〜6（安全・置き場所・工具）のASIN確認（2026-12-03）
+
+確認方法: 専用タブで amazon.co.jp/dp/<ASIN> を開き、#productTitle・登録情報（型番）・在庫・販売元を読んだ。
+
+| 商品名 | 結果 | ASIN | 価格（表示） | 記事での表記 | 販売元 / 在庫 / カテゴリ | 使用記事 |
+|---|---|---|---|---|---|---|
+| パナソニック 住宅用火災警報器 けむり当番 薄型 2種 電池式 SHK48455K | 確認済み（タイトルにメーカー名と型番、在庫あり） | B0BZYC7D68 | ￥2,720 | ¥2,700前後 | 住まいるライト / 在庫あり / 防火 › 火災警報器 | laser-cutter-safety-guide / 3d-printer-placement-checklist |
+| ELEGOO PLA 1.75mm 1kg ホワイト | 確認済み（タイトルにメーカー名、登録型番 JP-EL-3D-P02、在庫あり） | B0BM4BK4LS | ￥1,579（-19%、参考価格 ￥1,950） | ¥1,600前後 | ELEGOO Official JP / 在庫あり / フィラメント素材 | 3d-printer-starter-tools-supplies |
+| ホーザン プラスチックニッパー N-25-125 | 確認済み（タイトルにメーカー名と型番、在庫あり） | B01L87XIFC | ￥2,382（参考価格 ￥3,575） | ¥2,400前後 | Amazon.co.jp / 残り9点 / 精密作業用ニッパ | 同上 |
+| シンワ測定 デジタルノギス カーボンファイバー大文字 150mm 19990 | 確認済み（タイトルにメーカー名と品番、在庫あり） | B08BP9PW2N | ￥2,721 | ¥2,700前後 | 在庫あり / 測定工具 › ノギス | 同上 |
+| ホーザン ピンセット P-881 | 確認済み（タイトルにメーカー名と型番、在庫あり） | B000TGLTI2 | ￥774 | ¥770前後 | Amazon.co.jp / 在庫あり / ピンセット | 同上 |
+| コニシ ボンド アロンアルフア EXTRA 速効多用途 2g #04612 | 確認済み（タイトルにメーカー名と品番、在庫あり） | B002P989CU | ￥553 | ¥550前後 | Amazon.co.jp / 在庫あり / 接着剤 | 同上 |
+| Bambu Lab PLA ベーシック ブラック | 不採用（search・記事未使用） | B0CGR29R63 | ￥2,272（-16%） | — | Bambu Japan。在庫表示が空（#availability に「在庫あり」の文言なし）。登録型番 A00-K0-1.75-1000-spl | — |
+| Creality ツールキット 74ピース（ツールラップ） | 不採用 | B0CQ56BTQK | ￥5,193 | — | Amazon Global Store 新規出品者（公式でない）。タイトルに型番なし | — |
+| Bambu Lab A1/A1 mini 用ノズル各種 | 不採用 | 複数 | — | — | 検索結果はUniTak3D・GOKEIなどの互換品で、Bambu Japanの純正の出品が見当たらず | — |
+| xTool 空気清浄機・Smoke Purifier | 不採用 | B0HCNX1HWR 他 | — | — | F2専用など機種ごとに対応が違い、M2等との適合を確認できず | — |
+
+### メモ（2026-12-03）
+- 安全の出典: xTool M2（support.xtool.com/article/3348）、F1 Lite（/article/1928）、P2S（/article/1649）、D1安全ガイド（/article/354）、パナソニック インダストリーのレーザー安全解説（クラス分け）。JIS C 6802の原文（JSA）はPDFを読み取れず、解説資料の範囲で記載。Creality Falcon A1/A1C の安全上の注意（wiki.creality.com）は本文を取得できず未使用。
+- 置き場所の出典: 米国肺協会（lung.org）3Dプリンターの記事、EPA「3D Printing Research at EPA」、CPSC 2024-06-13 Bambu Lab A1 リコール。日本の公的機関（消費者庁・経産省・NITE）の3Dプリンター排出物の注意喚起は確認できず。経産省リコール情報とPSCリーフレットは403で取得できず未使用。
+- 同梱品の出典: Bambu Lab Wiki「Supplemental Instructions for Packaging List」（A1 mini）、「Bambu Lab Textured PEI Plate Cleaning Guide」。
+- A1 mini の通常価格（¥30,000前後）は、既存の2026-12-03「価格の再確認」の公式ストア過去価格（￥29,800）による。
+- ノギス・ニッパー等の参考価格（打ち消し線）は、記事の価格の根拠にしていない。HOZAN N-25-125 は参考価格 ￥3,575 に対し表示 ￥2,382（約33%引き）で、通常価格は確認できず、表示価格を丸めて記載。
+
+### 修正メモ（2026-12-03・レビュー対応）
+- ELEGOO PLA（B0BM4BK4LS）は「通常価格¥1,950前後（確認時点はセール中で¥1,600前後）」で記載（社長決定）。記事3の計算は通常価格で統一。
+- 火災警報器 B0BZYC7D68 の商品カードは記事2のみに残し、記事1は本文リンクのみ。
+- xTool F1 Lite の保護メガネ（445±15nm: OD6超、655±5nm: OD3超）は support.xtool.com/article/1780（LSO Training for xTool F1 Lite）で確認。同ページに「professional use only」「住宅地・訓練を受けていない人や子どもがいる場所では使わない」の記載あり。
+- EPA の URL: https://www.epa.gov/chemical-research/3d-printing-research-epa で、「公表研究は限られ、成人のみ対象」「NIOSHの推奨」の記述を自分のタブで確認。
