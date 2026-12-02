@@ -233,6 +233,10 @@ RFIDの無いフィラメントも、本体の画面やスライサー（造形�
 
 <!-- AD -->
 
+:::note 計算してみる
+当サイトと同じ運営者が作った無料の計算ツール「けいさん工房」の[フィラメント長さ⇔重さ](https://keisan-kobo.github.io/tools/filament-length-weight/)で、スライサーに長さ（m）しか表示されないときも、重さ（g）に換算すれば上の g 単価と照らし合わせて材料費を見積もれます。
+:::
+
 ## 各製品の詳しい解説
 
 PLAフィラメントは、まず「多色ユニットでRFIDの自動認識を使うか」で、純正品か汎用品かが分かれます。Bambu LabのAMSを使うならBambu Lab PLA ベーシック（1本目はスプール付き、以降は詰め替え）、CrealityのCFSを使うならCreality Hyper PLA RFIDが候補です。
