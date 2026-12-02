@@ -8,11 +8,11 @@
 # [done] 初心者向け 3Dプリンター おすすめ 3万円台 5万円以下 比較
 # [done] 多色 3Dプリンター おすすめ 比較 AMS CFS Combo 色替え 選び方
 # [done] Bambu Lab A1 mini vs A1 比較 造形サイズ 価格 どっち
-Bambu Lab P2S Combo レビュー 仕様 A1との違い 密閉型
-Creality K2 Pro Combo vs K2 Plus Combo 比較 造形サイズ チャンバー加熱
+# [done] Bambu Lab P2S Combo レビュー 仕様 A1との違い 密閉型
+# [done] Creality K2 Pro Combo vs K2 Plus Combo 比較 造形サイズ チャンバー加熱
 # [done] 密閉型 3Dプリンター おすすめ 比較 ABS ASA 換気 フィルター
 # [done] 大型 3Dプリンター おすすめ 比較 300mm 350mm 造形サイズ
-ELEGOO Centauri Carbon 2 レビュー 仕様 Combo 価格
+# [done] ELEGOO Centauri Carbon 2 レビュー 仕様 Combo 価格
 # [done] 光造形 3Dプリンター おすすめ 比較 初心者 レジン 洗浄 硬化
 # [done] PLA フィラメント おすすめ 比較 g単価 1kg 選び方
 # [done] PETG ABS ASA TPU フィラメント 違い 選び方 対応機種
@@ -20,7 +20,7 @@ ELEGOO Centauri Carbon 2 レビュー 仕様 Combo 価格
 3Dプリンター 1作品 原価 計算 フィラメント代 g単価 早見表
 # [done] 家庭用 レーザー加工機 おすすめ 比較 xTool 密閉型 クラス1
 # [done] レーザー加工機 安全対策 保護メガネ 換気 火災 クラス 選び方
-レーザー加工機 3Dプリンター どっちを買う 違い できること
+# [done] レーザー加工機 3Dプリンター どっちを買う 違い できること
 # [done] 3Dプリンター 置き場所 騒音 臭い 換気 設置 チェックリスト
 # [done] 3Dプリンター 最初に揃える 工具 消耗品 一覧 ノズル ビルドプレート
 3Dプリンター 造形データ 入手 作り方 無料 CAD スライサー 入門

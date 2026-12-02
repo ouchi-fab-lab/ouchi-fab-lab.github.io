@@ -176,3 +176,12 @@
 - 火災警報器 B0BZYC7D68 の商品カードは記事2のみに残し、記事1は本文リンクのみ。
 - xTool F1 Lite の保護メガネ（445±15nm: OD6超、655±5nm: OD3超）は support.xtool.com/article/1780（LSO Training for xTool F1 Lite）で確認。同ページに「professional use only」「住宅地・訓練を受けていない人や子どもがいる場所では使わない」の記載あり。
 - EPA の URL: https://www.epa.gov/chemical-research/3d-printing-research-epa で、「公表研究は限られ、成人のみ対象」「NIOSHの推奨」の記述を自分のタブで確認。
+
+## 記事（P2S／K2／Centauri Carbon 2／レーザー vs 3Dプリンター）の価格再確認（2026-12-03）
+
+新規ASINなし（すべて確認済みのASINを再利用）。自分専用のタブで /dp/<ASIN> を開き、価格・在庫・販売元を再確認。
+- P2S Combo B0FT818HCH ¥115,999（参考価格¥159,840・-27%）／P2S B0FT7ZLSSC ¥79,999（過去価格¥108,000・-26%、在庫表記なし）
+- K2 Pro Combo B0FKBJL9TG ¥119,900（過去価格¥145,000・-17%）／K2 Plus Combo B0DRXKK2N3 ¥179,900（過去価格¥219,999・-18%）
+- Centauri Carbon 2 B0GYYL7PP8 ¥56,099（過去価格¥65,999）／Combo B0G52435RH ¥67,992（参考価格¥79,999・-15%、残り3点）。ELEGOO公式JPは単体¥54,800・Combo¥59,800（予約、出荷12/22予定）
+- Falcon A1 ¥71,399／A1C ¥63,600／xTool M2 10W ¥106,305／20W ¥149,999／F1 Lite ¥90,340／A1 mini ¥26,980／A1 ¥43,000
+- 公式の食い違い: K2 Plus重量（creality.com 35kg、既存記事は32kg）、Centauri Carbon 2の「最適」材料（単体ページはPLA/PETG/TPU/PLA-CF、Comboページは PLA/PETG/ABS/ASA）
