@@ -185,3 +185,10 @@
 - Centauri Carbon 2 B0GYYL7PP8 ¥56,099（過去価格¥65,999）／Combo B0G52435RH ¥67,992（参考価格¥79,999・-15%、残り3点）。ELEGOO公式JPは単体¥54,800・Combo¥59,800（予約、出荷12/22予定）
 - Falcon A1 ¥71,399／A1C ¥63,600／xTool M2 10W ¥106,305／20W ¥149,999／F1 Lite ¥90,340／A1 mini ¥26,980／A1 ¥43,000
 - 公式の食い違い: K2 Plus重量（creality.com 35kg、既存記事は32kg）、Centauri Carbon 2の「最適」材料（単体ページはPLA/PETG/TPU/PLA-CF、Comboページは PLA/PETG/ABS/ASA）
+
+## 2026-12-16 Bambu Lab A1 mini / A1 の設置寸法（公式Wiki の FAQ と図で確認）
+
+- 出典：https://wiki.bambulab.com/en/a1-mini/manual/faq 、 https://wiki.bambulab.com/en/a1/manual/faq
+- ベッドが動くのに必要な奥行き：A1 mini 約390mm／A1 約695mm（本文に「410 mm + 90 mm + 195 mm = 695 mm」と明記）
+- AMS lite を横に置いたとき：A1 mini 幅612×高さ483mm／A1 幅680×高さ620mm（図の値、チューブを含む）
+- 本体の幅：A1 は図でも465mm（465×410×430 は幅×奥行×高さの順）。A1 mini は仕様ページ347mm・図358mmで食い違う。
