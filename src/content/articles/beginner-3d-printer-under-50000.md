@@ -116,12 +116,12 @@ flow:
 
 ## 5万円以下の3Dプリンターは「作りたい大きさ」で選ぶ
 
-| 作りたいものの大きさ | 候補 | 本体の通常価格 | PLA 1kg込み |
-|---|---|---|---|
-| 18cm角まで | Bambu Lab A1 mini | 約3万円 | 約3.2万円 |
-| 22cm角まで | Creality Ender-3 V3 Neo | 約3.3万円 | 約3.5万円 |
-| 22cm角まで（CoreXY） | FLASHFORGE Adventurer 5M | 約4万円 | 約4.2万円 |
-| 25cm角まで | Bambu Lab A1 | 約4.9万円 | 約5.1万円 |
+| 作る大きさ | 候補 | 通常価格（PLA 1kg込み） |
+|---|---|---|
+| 18cm角まで | Bambu Lab A1 mini | 約3万円（約3.2万円） |
+| 22cm角まで | Creality Ender-3 V3 Neo | 約3.3万円（約3.5万円） |
+| 22cm角まで（CoreXY） | FLASHFORGE Adventurer 5M | 約4万円（約4.2万円） |
+| 25cm角まで | Bambu Lab A1 | 約4.9万円（約5.1万円） |
 
 **材料のPLAまで含めて5万円に収まるのは、上の3機種**です。A1は、材料を1本足すと5万円を少し超えます。4色で作れるA1 mini ComboとSPARKX i7 Nano Comboは、本体だけの価格が、確認時点ではセール中に限り5万円以下でした。
 
