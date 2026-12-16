@@ -3,7 +3,7 @@ title: ELEGOO Centauri Carbon 2 Combo の仕様の読み方｜初代との違い
 slug: elegoo-centauri-carbon-2-combo-guide
 description: ELEGOO Centauri Carbon 2 と Combo を、公式の仕様ページから読み解きます。初代との違い、速度・加速度の読み方、CANVAS（4色）、単体との価格差（Amazon.co.jpと公式ストアの違い）、向く人と向かない人まで整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-16
 priceCheckedOn: "2026年12月3日"
 category: 3d-printers
 type: review
@@ -253,7 +253,7 @@ Centauri Carbon 2のComboと単体に加えて、同じ256mm角・4色のP2S Com
 
 ## 買わなくてよいケース
 
-PLA・PETGの小物だけを作るなら、密閉型は必須ではありません。開放型のA1 miniやA1は、価格を抑えやすい選択肢です。違いは[Bambu Lab A1 mini と A1 の違い](/articles/bambu-a1-mini-vs-a1/)で整理しています。ABS・ASAを使い、乾燥機能付きの多色ユニットも欲しい場合は、[Bambu Lab P2S Comboの仕様の読み方](/articles/bambu-lab-p2s-combo-vs-a1/)も参考にしてください。
+PLA・PETGの小物だけを作るなら、密閉型は必須ではありません。同じ256mm角のA1と迷う場合は、[Bambu Lab A1 と Centauri Carbon 2 はどっち？](/articles/bambu-a1-vs-centauri-carbon-2-docchi/)で、置き場所と材料から決められます。開放型のA1 miniやA1は、価格を抑えやすい選択肢です。違いは[Bambu Lab A1 mini と A1 の違い](/articles/bambu-a1-mini-vs-a1/)で整理しています。ABS・ASAを使い、乾燥機能付きの多色ユニットも欲しい場合は、[Bambu Lab P2S Comboの仕様の読み方](/articles/bambu-lab-p2s-combo-vs-a1/)も参考にしてください。
 
 機種全体の比較は[家庭用3Dプリンターのおすすめ比較](/articles/home-3d-printer-comparison/)にあります。
 

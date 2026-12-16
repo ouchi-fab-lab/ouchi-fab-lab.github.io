@@ -3,7 +3,7 @@ title: 初心者向け3Dプリンターおすすめ比較｜2万円台後半〜5
 slug: beginner-3d-printer-under-50000
 description: 2万円台後半から5万円以下の初心者向け3Dプリンター6機種を、造形サイズ・体積あたりの価格・対応材料・多色対応のメーカー公開値で比較。通常価格とセール時の違い、フィラメント込みの初期費用、予算内で選べないものも整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-16
 priceCheckedOn: "2026年12月2日"
 category: 3d-printers
 type: comparison
@@ -131,7 +131,7 @@ flow:
 最初に、5万円以下でできることとできないことを整理します。判断の軸は、**造形サイズ、使える材料、色数、本体の構造**の4つです。
 
 :::point 5万円以下は、ABS・ASAを使えない機種が中心
-当サイトが確認した密閉型で最も安いのは、[密閉型3Dプリンターのおすすめ比較](/articles/enclosed-3d-printer-comparison/)で扱っているELEGOO Centauri Carbon 2（¥56,000前後）です。つまり、5万円以下の6機種は、いずれもメーカーがABS・ASAを推奨していません。ABS・ASAは反りやすく臭いの出る材料で、メーカーは密閉型を勧めています。**主に使う材料はPLAとPETG、機種によってはTPU**と考えてください。
+当サイトが確認した密閉型で最も安いのは、[密閉型3Dプリンターのおすすめ比較](/articles/enclosed-3d-printer-comparison/)で扱っているELEGOO Centauri Carbon 2（¥56,000前後）です。つまり、5万円以下の6機種は、いずれもメーカーがABS・ASAを推奨していません。ABS・ASAは反りやすく臭いの出る材料で、メーカーは密閉型を勧めています。**主に使う材料はPLAとPETG、機種によってはTPU**と考えてください。A1に少し足して密閉型にするかで迷う場合は、[A1 と Centauri Carbon 2 の比較](/articles/bambu-a1-vs-centauri-carbon-2-docchi/)をご覧ください。
 :::
 
 | 見るポイント | 5万円以下での目安 | 注意点 |
