@@ -170,7 +170,7 @@ PLAとPETGしか使わないなら、密閉型は必須ではありません。�
 
 A1は横に、Centauri Carbon 2は上に伸びます。**横に余裕がないならCentauri Carbon 2、上に棚があるならA1**が置きやすい形です。
 
-A1は、単体を買ってからAMS liteを追加できます。Centauri Carbon 2も、公式ストアではCANVASが別売りと表記されていますが、後付けの条件は購入前にメーカーの案内で確かめてください。
+A1は、単体を買ってからAMS liteを追加できます。Centauri Carbon 2も、公式ストアではCANVASが別売りと表記されていますが、後付けの条件は購入前にメーカーの案内で確かめてください。CANVASの内容と、単体とComboの価格差は[Centauri Carbon 2 Combo の仕様の読み方](/articles/elegoo-centauri-carbon-2-combo-guide/)で整理しています。
 
 どちらも、色を替えるたびに材料を捨てます。色数が多い作品ほど材料と時間が増える点は同じです。詳しくは[多色印刷できる3Dプリンターの比較](/articles/multicolor-3d-printer-comparison/)で扱っています。
 

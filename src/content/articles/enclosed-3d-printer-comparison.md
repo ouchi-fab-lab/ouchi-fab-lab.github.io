@@ -217,7 +217,7 @@ ABSでも、原価の大半は材料費です。ただしABS・ASAは反りに�
 
 ## 各製品の詳しい解説
 
-密閉型を選ぶときは、まず「チャンバーのヒーター加熱が必要か」で2つに分けると絞り込みやすくなります。ABS・ASAの小〜中型パーツが中心なら、ヒーターのないCentauri Carbon 2・P2S・Adventurer 5M Proが候補です（P2S単体は確認時に在庫の表示がなかったため、下の商品カードには載せていません）。大きなABS・ASAパーツを作りたい、反りやすい材料をより安定させたいなら、能動加熱のあるKobra S1 Max・K2 Pro Combo・K2 Plus Comboを検討します。
+密閉型を選ぶときは、まず「チャンバーのヒーター加熱が必要か」で2つに分けると絞り込みやすくなります。ABS・ASAの小〜中型パーツが中心なら、ヒーターのないCentauri Carbon 2・P2S・Adventurer 5M Proが候補です（P2S単体は確認時に在庫の表示がなかったため、下の商品カードには載せていません）。大きなABS・ASAパーツを作りたい、反りやすい材料をより安定させたいなら、能動加熱のあるKobra S1 Max・K2 Pro Combo・K2 Plus Comboを検討します。K2の2機種の差は[K2 Pro Combo と K2 Plus Combo の違い](/articles/creality-k2-pro-combo-vs-k2-plus-combo/)で確認できます。
 
 <!-- PRODUCTS -->
 

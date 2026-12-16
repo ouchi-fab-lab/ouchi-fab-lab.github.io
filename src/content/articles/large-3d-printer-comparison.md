@@ -219,7 +219,7 @@ flow:
 
 ## 各製品の詳しい解説
 
-大型機は、「置き場所に奥行きの余裕があるか」と「ABS・ASAで大きなものを作るか」で選び分けます。奥行きに余裕があり、PLA・PETG中心で安く大きく作りたいならNeptune 4 MaxかKobra 3 Max V2、床面積を抑えたい・ABS・ASAも使いたいならCoreXYで密閉型のK2 Pro Combo・Kobra S1 Max・K2 Plus Comboが候補です。
+大型機は、「置き場所に奥行きの余裕があるか」と「ABS・ASAで大きなものを作るか」で選び分けます。奥行きに余裕があり、PLA・PETG中心で安く大きく作りたいならNeptune 4 MaxかKobra 3 Max V2、床面積を抑えたい・ABS・ASAも使いたいならCoreXYで密閉型のK2 Pro Combo・Kobra S1 Max・K2 Plus Comboが候補です。K2 Pro ComboとK2 Plus Comboで迷ったら、[2機種の違いを比べた記事](/articles/creality-k2-pro-combo-vs-k2-plus-combo/)で、造形サイズ・重さ・価格差を並べています。
 
 <!-- PRODUCTS -->
 
