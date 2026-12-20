@@ -144,7 +144,7 @@
 | ELEGOO PETG／PLA／ABS／TPU | ￥1,335／￥1,579／￥1,920／￥2,435 | 参考価格 ￥1,452／￥1,950／￥2,259／￥2,899 |
 
 ### メモ（2026-12-03）
-- FLASHFORGE Adventurer 5M のベッド最高温度：公式製品ページ（flashforge.com/products/adventurer-5m-3d-printer）の仕様は「Platform Temperature 100ºC」。検索では FLASHFORGE サポートや販売店の資料に 110℃ の表記もあった（サポートページ本体は確認できず）。記事1は100℃とし、他資料に110℃表記がある旨を添えた。既存の home-3d-printer-comparison は100℃、multicolor の AD5X は110℃で、Adventurer 5M の値は既存記事と一致している。
+- FLASHFORGE Adventurer 5M のベッド最高温度：公式製品ページ（flashforge.com/products/adventurer-5m-3d-printer）の仕様は「Platform Temperature 100ºC」。検索では FLASHFORGE サポートや販売店の資料に 110℃ の表記もあった（サポートページ本体は確認できず）。記事1は100℃とし、他資料に110℃表記がある旨を添えた。既存の home-3d-printer-comparison は100℃、multicolor の AD5X は110℃で、Adventurer 5M の値は既存記事と一致している。 → 2026-12-20 に110℃へ変更（末尾の節を参照）
 - Bambu Lab 公式ストアのA1 Combo・A1 mini Combo の個別価格は、ページ上の選択肢から読み取れなかった。
 
 ## 記事4〜6（安全・置き場所・工具）のASIN確認（2026-12-03）
@@ -192,3 +192,7 @@
 - ベッドが動くのに必要な奥行き：A1 mini 約390mm／A1 約695mm（本文に「410 mm + 90 mm + 195 mm = 695 mm」と明記）
 - AMS lite を横に置いたとき：A1 mini 幅612×高さ483mm／A1 幅680×高さ620mm（図の値、チューブを含む）
 - 本体の幅：A1 は図でも465mm（465×410×430 は幅×奥行×高さの順）。A1 mini は仕様ページ347mm・図358mmで食い違う。
+
+## 2026-12-20 Adventurer 5M / 5M Pro のベッド最高温度
+
+- 日本公式サイトの仕様は、どちらも「最高プラットフォーム温度 110℃」（https://flashforge.jp/product/adventurer5m/ 、 https://flashforge.jp/product/adventurer5m-pro/ ）。英語版の公式ページは100℃の表記（2026-12-02 の記録）。記事は日本公式サイトの110℃にそろえた。
