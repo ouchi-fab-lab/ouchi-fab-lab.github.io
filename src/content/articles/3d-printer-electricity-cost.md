@@ -3,7 +3,7 @@ title: 3Dプリンターの電気代は1時間いくら？ 消費電力と1作�
 slug: 3d-printer-electricity-cost
 description: 3Dプリンターの電気代を、メーカー公開の平均消費電力と31円/kWhで試算。1時間・1作品・1か月あたりの目安、待機電力、定格消費電力で計算してはいけない理由、フィラメント代を含めた原価まで整理します。
 date: 2026-12-01
-updated: 2026-12-15
+updated: 2026-12-20
 priceCheckedOn: "2026年11月30日"
 category: beginners-guide
 type: guide
@@ -13,7 +13,7 @@ products:
     price: "¥27,000前後"
     rating: 4.3
     spec: "造形180×180×180mm／PLA平均消費電力80W・待機6.1〜7.3W（Wi-Fi接続時）／最大消費電力150W（メーカー公開値）"
-    pros: ["PLAの平均消費電力80Wは、メーカーが公開している機種の中で最も小さい", "最大消費電力も150Wと小さく、電源まわりの心配が少ない", "AMS liteを足せば4色の多色造形に対応できる"]
+    pros: ["PLAの平均消費電力80Wは、この記事で比べた機種の中で最も小さい", "最大消費電力も150Wと小さく、電源まわりの心配が少ない", "AMS liteを足せば4色の多色造形に対応できる"]
     cons: ["造形サイズは18cm角まで", "開放型でベッド最高80℃のため、ABS・ASAは推奨されていない"]
     affiliate:
       amazon: "B0CRYJBKQQ"
@@ -86,7 +86,7 @@ chart:
 quickPicks:
   - label: PLAの小物中心で電力を抑えたい
     product: 1
-    reason: PLAの平均消費電力80Wは、メーカーが公開している機種の中で最も小さい
+    reason: PLAの平均消費電力80Wは、この記事で比べた機種の中で最も小さい
   - label: 25cm角クラスの大きさが必要
     product: 2
     reason: PLAの平均消費電力は95Wで、待機電力はA1 miniより小さい公開値
