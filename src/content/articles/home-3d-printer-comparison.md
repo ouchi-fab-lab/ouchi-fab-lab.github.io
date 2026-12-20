@@ -273,7 +273,7 @@ ABS・ASAは造形中に臭いや揮発性有機化合物（VOC）が出るた�
 
 ### Q1. はじめての1台は、どの機種が無難ですか？
 
-A. 作りたいものが小物中心ならA1 mini、20cmを超えるものも作りたいならA1が候補になります。どちらもPLA・PETG・TPUが推奨範囲で、後から多色ユニット（AMS lite）を追加できます。ABSやASAを使いたい場合は、密閉型のCentauri Carbon 2 ComboやP2S Comboを検討してください。
+A. 作りたいものが小物中心ならA1 mini、20cmを超えるものも作りたいならA1が候補になります。どちらもPLA・PETG・TPUが推奨範囲で、後から多色ユニット（AMS lite）を追加できます。ABSやASAを使いたい場合は、密閉型のCentauri Carbon 2 ComboやP2S Comboを検討してください。A1とP2S Comboで迷うなら、[2機種の違い](/articles/bambu-lab-p2s-combo-vs-a1/)を先に見ると決めやすくなります。
 
 ### Q2. CoreXYとベッドスリンガーで、仕上がりは変わりますか？
 
@@ -297,7 +297,7 @@ A. 2026年11月30日時点では、Amazon.co.jpに販売元が「Bambu Japan」�
 
 - 小物中心で安く始めるならA1 mini、多色も試したいならA1 mini Combo。
 - 25cm角クラスを4万円台で選ぶならA1、CoreXYの開放型ならAdventurer 5M。
-- ABS・ASAも使いたいなら密閉型。7万円前後ならCentauri Carbon 2 Combo、多色ユニットと材料対応の広さを重視するならP2S Combo。
+- ABS・ASAも使いたいなら密閉型。7万円前後ならCentauri Carbon 2 Combo、多色ユニットと材料対応の広さを重視するならP2S Combo。Centauri Carbon 2 Comboの仕様と注意点は[くわしい記事](/articles/elegoo-centauri-carbon-2-combo-guide/)で読み解いています。
 - 30cm以上の大物を一体で作りたいならK2 Pro Combo、さらに大きくするならK2 Plus Combo。
 
 PLAで小物を作る範囲なら、1作品の原価は機種による差が小さく、材料費が大半を占めます。電気代の詳しい試算は[3Dプリンターの電気代の記事](/articles/3d-printer-electricity-cost/)、FDM方式と光造形方式の違いや最初にそろえるものは[3Dプリンターの始め方の記事](/articles/how-to-start-3d-printing/)で解説しています。

@@ -3,7 +3,7 @@ title: Bambu Lab A1 mini と A1 の違い｜高さ・設置寸法・造形サイ
 slug: bambu-a1-mini-vs-a1
 description: A1 mini の本体は幅347×奥行315×高さ365mm、A1 は幅465×奥行410×高さ430mm。造形サイズ（180mm角と256mm角）、重さ、ベッドが動くときに必要な奥行き、価格、Comboとの違いをメーカー公開値で比べ、どちらを選ぶかを整理します。
 date: 2026-12-03
-updated: 2026-12-16
+updated: 2026-12-20
 priceCheckedOn: "2026年12月2日"
 category: 3d-printers
 type: comparison
@@ -202,7 +202,7 @@ A1 miniもA1も、単体を買って後からAMS liteを追加できます。Com
 
 本体だけを見ると奥行きの差は約10cmですが、**動かすときは約30cmの差**になります。A1は、公式の案内どおり前後に余裕を取ると、奥行き60cmの棚や、壁に付けた奥行き60cmの机には収まりません。
 
-※出典はBambu Lab公式WikiのFAQ（[A1 mini](https://wiki.bambulab.com/en/a1-mini/manual/faq)・[A1](https://wiki.bambulab.com/en/a1/manual/faq)、2026年12月16日確認）。A1 miniの本体の幅は、仕様ページでは347mm、公式Wikiの図では358mmです。すき間が小さい場所に置くなら、大きいほうで考えてください。
+※出典はBambu Lab公式WikiのFAQ（[A1 mini](https://wiki.bambulab.com/en/a1-mini/manual/faq)・[A1](https://wiki.bambulab.com/en/a1/manual/faq)、2026年12月16日確認）。A1 miniの本体の幅は、仕様ページでは347mm、公式Wikiの図では358mmです。すき間が小さい場所に置くなら、大きいほうで考えてください。台の強さや換気まで含めた確認は[3Dプリンターの置き場所のチェックリスト](/articles/3d-printer-placement-checklist/)にまとめています。
 
 静音性は、Amazon.co.jpの商品名でどちらも「静音設計（＜48dB）」と表記されています。同じ表記なので、騒音は2機種の選択理由になりにくいと考えられます。
 
@@ -270,7 +270,7 @@ Bambu Lab公式Wikiの「Printer and AMS power parameters」では、PLAを造�
 
 ## どちらも買わなくてよいケース
 
-- **ABS・ASAで部品を作りたい。** 両機種とも開放型でメーカーが推奨していません。[密閉型3Dプリンターのおすすめ比較](/articles/enclosed-3d-printer-comparison/)の機種が候補です。
+- **ABS・ASAで部品を作りたい。** 両機種とも開放型でメーカーが推奨していません。[密閉型3Dプリンターのおすすめ比較](/articles/enclosed-3d-printer-comparison/)の機種が候補です。同じBambu Labでそろえたいなら、[P2S ComboとA1の違い](/articles/bambu-lab-p2s-combo-vs-a1/)で、価格差に見合うかを確かめられます。
 - **30cm角を超える大物を作りたい。** A1の256mm角でも足りないため、[大型3Dプリンターの比較](/articles/large-3d-printer-comparison/)を先に見ましょう。
 - **細かい造形（フィギュアのディテールなど）を最優先したい。** 光造形のほうが向く場合があります。選び方は[光造形3Dプリンターの比較](/articles/resin-3d-printer-comparison/)で扱っています。
 - **まだ3Dプリンターで何を作るか決まっていない。** 最初の1台の考え方は、[3Dプリンターの始め方](/articles/how-to-start-3d-printing/)で整理しています。
