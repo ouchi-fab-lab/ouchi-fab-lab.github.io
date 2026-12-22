@@ -3,7 +3,7 @@ title: 大型造形できる3Dプリンターおすすめ比較｜300mm・350mm�
 slug: large-3d-printer-comparison
 description: 造形サイズ300mm以上の大型3Dプリンター5機種を、造形サイズ・体積、本体寸法と動作時の必要スペース、重さ、密閉か開放かのメーカー公開値で比較。大物の材料費の目安と、1kgスプールを使い切るときの注意点も整理します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: 3d-printers
 type: comparison
@@ -97,11 +97,11 @@ flow:
     q2: { q: "ABS・ASAで大きなものを作りたい、または床面積を抑えたい？", yes: q3, no: r_bed }
     q3: { q: "造形サイズと多色ユニットの組み合わせは？", options: [{ label: "350mm角・多色ユニットは別売でよい", next: r_s1 }, { label: "300mm角・多色ユニット付き", next: r_k2pro }, { label: "350mm角・多色ユニット付き", next: r_k2plus }] }
     r_none: { label: "この大きさなら", result: "大型機は不要（256mm角クラスで足ります）", text: "A1やCentauri Carbon 2などの256mm角クラスは、本体が小さく軽く、価格の選択肢も多いゾーンです。家庭用3Dプリンターの比較記事を参考にしてください。" }
-    r_bed: { result: "ELEGOO Neptune 4 Max / ANYCUBIC Kobra 3 Max V2", product: [1, 2], text: "420mm角のベッドスリンガー。Neptune 4 Maxは¥56,000前後、高さ500mmのKobra 3 Max V2は¥70,000前後です。動作時の奥行きと床面積に注意してください。" }
+    r_bed: { result: "ELEGOO Neptune 4 Max / ANYCUBIC Kobra 3 Max V2", product: [1, 2], text: "420mm角のベッドスリンガー。Neptune 4 Maxは¥56,000前後、高さ500mmのKobra 3 Max V2は¥70,000前後です。造形は420mm角までです。Neptune 4 Maxは動作時に奥行き950mmが必要なので、奥行きと床面積に注意してください。" }
     r_s1: { result: "ANYCUBIC Kobra S1 Max", product: 4, text: "350mm角の密閉型CoreXYで、チャンバーの能動加熱65℃。多色造形には別売のACE 2 Proが必要です。" }
     r_k2pro: { result: "Creality K2 Pro Combo", product: 3, text: "300mm角・チャンバー加熱・CFS付き。CFSを上に載せると高さ850mmになります。" }
     r_k2plus: { result: "Creality K2 Plus Combo", product: 5, text: "350mm角・CFS付きで最大16色まで拡張できます。本体32〜35kg（公式ページにより表記が異なる）で、5機種の中で最も重い機種です。" }
-  note: "※部品の寸法には、ブリムやサポート材のためにひと回り余裕を見込んでください。"
+  note: "※部品の寸法には、ブリムやサポート材のためにひと回り余裕を見込んでください。一辺350mmを超える部品は、この図の密閉型では一体で造形できません（420mm角の2機種は開放型です）。"
 ---
 
 ## はじめに：この記事で分かること

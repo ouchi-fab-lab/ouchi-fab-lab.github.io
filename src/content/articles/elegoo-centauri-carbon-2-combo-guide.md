@@ -3,7 +3,7 @@ title: ELEGOO Centauri Carbon 2 Combo の仕様の読み方｜初代との違い
 slug: elegoo-centauri-carbon-2-combo-guide
 description: ELEGOO Centauri Carbon 2 と Combo を、公式の仕様ページから読み解きます。初代との違い、速度・加速度の読み方、CANVAS（4色）、単体との価格差（Amazon.co.jpと公式ストアの違い）、向く人と向かない人まで整理します。
 date: 2026-12-03
-updated: 2026-12-16
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: 3d-printers
 type: review
@@ -81,10 +81,10 @@ flow:
   start: q1
   nodes:
     q1: { q: "ABS・ASAなどを使う予定がある？", yes: q2, no: q4 }
-    q2: { q: "最初から4色の多色造形をしたい？", yes: r_combo, no: r_single }
+    q2: { q: "最初から4色の多色造形をしたい？", yes: q5, no: r_single }
     q4: { q: "多色造形をしたい？", yes: q5, no: r_a1 }
     q5: { q: "増設や乾燥機能も1台でまとめたい？", yes: r_p2s, no: r_combo }
-    r_combo: { result: "ELEGOO Centauri Carbon 2 Combo", product: 1, text: "密閉型CoreXYにCANVAS（4色）付き。販売先ごとの価格と、出荷時期を確認してください。" }
+    r_combo: { result: "ELEGOO Centauri Carbon 2 Combo", product: 1, text: "密閉型CoreXYにCANVAS（4色）付き。販売先ごとの価格と、出荷時期を確認してください。本体は500×480×743mm・19.35kgです。" }
     r_single: { result: "ELEGOO Centauri Carbon 2（単体）", product: 2, text: "単色から始め、CANVASは別売りです（公式ストアの表記）。" }
     r_a1: { label: "この使い方なら", result: "開放型でも足りるかもしれません", text: "PLA・PETGの単色の小物なら、A1 miniなど開放型の小型機でも足りることがあります。ABS・ASAは対象外です。", product: 4 }
     r_p2s: { result: "Bambu Lab P2S Combo", product: 3, text: "AMS 2 Proに乾燥機能があり、増設もできます。価格は約4.8万円高くなります。" }

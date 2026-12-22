@@ -3,7 +3,7 @@ title: Bambu Lab P2S Combo の仕様の読み方｜A1との違い・密閉型で
 slug: bambu-lab-p2s-combo-vs-a1
 description: Bambu Lab P2S Combo を、公式の仕様ページの数字から読み解きます。A1との違い（密閉型・フィルター・加速度・重さ・温度）、AMS 2 Proの乾燥機能、電気代と1作品の原価、向く人と向かない人まで整理します。
 date: 2026-12-03
-updated: 2026-12-16
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: 3d-printers
 type: review
@@ -84,7 +84,7 @@ flow:
     q3: { q: "4色以上の多色造形や、フィラメントの乾燥も1台でまとめたい？", yes: r_p2s, no: r_a1 }
     r_p2s: { result: "Bambu Lab P2S Combo", product: 1, text: "密閉型・カーボンフィルター・乾燥機能付きのAMS 2 Proがそろいます。本体14.9kgで、動作環境温度は10〜30℃です。" }
     r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 3, text: "同じ256mm角の密閉型CoreXYで、ノズルは最高350℃。多色ユニットCANVAS付きです。" }
-    r_a1: { result: "Bambu Lab A1", product: 2, text: "同じ256mm角で、本体価格と重さを抑えられます。開放型のため、ABS・ASAは対象外です。" }
+    r_a1: { result: "Bambu Lab A1", product: 2, text: "同じ256mm角で、本体価格と重さを抑えられます。開放型のため、ABS・ASAは対象外です。ベッドが前後に動くため、奥行きは約695mm空けてください。" }
   note: "※どの機種でも、ABS・ASAなどを使うときは換気が必要です。フィルターがあっても換気が不要になるわけではありません。"
 ---
 

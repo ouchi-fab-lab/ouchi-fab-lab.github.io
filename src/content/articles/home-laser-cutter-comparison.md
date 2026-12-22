@@ -3,7 +3,7 @@ title: 家庭用レーザー加工機おすすめ比較｜出力・加工範囲�
 slug: home-laser-cutter-comparison
 description: 家庭用レーザー加工機5機種を、出力・加工範囲・レーザーの安全クラス（クラス1密閉型か）のメーカー公開値で比較。JIS C 6802のクラス分け、保護メガネ、換気と排煙、火災対策、塩ビなど加工してはいけない素材まで整理します。
 date: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: laser-cutters
 type: comparison
@@ -94,13 +94,13 @@ flow:
   start: q1
   nodes:
     q1: { q: "厚めのアクリルや木材も切りたい？", yes: r_m2_20, no: q2 }
-    q2: { q: "A4サイズ（210×297mm）の板を1枚で加工したい？", yes: q3, no: q4 }
+    q2: { q: "150×150mmより大きい板（A4など）を1枚で加工したい？", yes: q3, no: q4 }
     q3: { q: "予算は7万円前後に抑えたい？", yes: r_falcon, no: r_m2_10 }
-    q4: { q: "持ち運んで、小さな面積を彫刻したい？", yes: r_f1, no: r_a1c }
-    r_m2_20: { result: "xTool M2 20W", product: 2, text: "クラス1の密閉型。黒アクリルの最大切断厚さは10Wの3mmに対し8mm（メーカー公開値）です。" }
-    r_falcon: { result: "Creality Falcon A1 10W", product: 3, text: "7万円前後で、クラス1の密閉型とA4を超える加工範囲を両立しています。" }
+    q4: { q: "持ち運んで、115×115mmに収まる小さな面積を彫刻したい？", yes: r_f1, no: r_a1c }
+    r_m2_20: { result: "xTool M2 20W", product: 2, text: "クラス1の密閉型。加工範囲は426×320mm、最大切断厚さはシナベニヤ10mm・黒アクリル8mm（10Wは3mm）までです（メーカー公開値）。透明・白っぽいアクリルは加工しにくいです。" }
+    r_falcon: { result: "Creality Falcon A1 10W", product: 3, text: "7万円前後で、クラス1の密閉型とA4を超える加工範囲を両立しています。加工範囲は305×381mmまでです。" }
     r_m2_10: { result: "xTool M2 10W", product: 1, text: "クラス1の密閉型で、加工範囲は5機種で最も広い426×320mm。本体は幅610mm・12.3kgです。" }
-    r_f1: { result: "xTool F1 Lite", product: 5, text: "4.45kgと軽く持ち運べますが、公式の安全上の注意ではClass 4（販売ページではクラス1と表記）。保護メガネと管理された作業場所が前提です。" }
+    r_f1: { result: "xTool F1 Lite", product: 5, text: "4.45kgと軽く持ち運べますが、公式の安全上の注意ではClass 4（販売ページではクラス1と表記）。保護メガネと管理された作業場所が前提です。加工範囲は115×115mmまでです。" }
     r_a1c: { result: "Creality Falcon A1C 10W", product: 4, text: "クラス1（取扱説明書などの条件つき）とうたう機種を6万円台で選べます。加工範囲は150×150mmで、コースターや名札など小物向けです。" }
   note: "※どの機種でも、換気・排煙、消火器、加工中に離れない、塩ビなど加工してはいけない素材を避ける、の4つは欠かせません。"
 ---

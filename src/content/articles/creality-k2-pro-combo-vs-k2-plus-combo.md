@@ -3,7 +3,7 @@ title: Creality K2 Pro Combo と K2 Plus Combo の違い｜300mm角と350mm角�
 slug: creality-k2-pro-combo-vs-k2-plus-combo
 description: Creality K2 Pro Combo と K2 Plus Combo を、造形サイズ・ノズル／ベッド温度・加速度・フィルター・重さ・CFS・価格差の公式公開値で比較。体積あたりの価格と、差額6万円を材料費に換算した目安から選び方を整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: 3d-printers
 type: comparison
@@ -68,10 +68,10 @@ flow:
   start: q1
   nodes:
     q1: { q: "作りたいものの一番大きい部品は、280mm以下に収まる？", yes: r_pro, no: q2 }
-    q2: { q: "330mm前後の部品を一体で造形したい（ヘルメットなど）？", yes: r_plus, no: q3 }
+    q2: { q: "300mmを超える部品を一体で造形したい（ヘルメットなど）？", yes: r_plus, no: q3 }
     q3: { q: "ノズル350℃・ベッド120℃など、高温の設定が必要？", yes: r_plus, no: r_pro }
-    r_pro: { result: "Creality K2 Pro Combo", product: 1, text: "300mm角、チャンバー最大60℃、CFS付き。本体は23.7kgで、K2 Plusより軽く価格も低めです。" }
-    r_plus: { result: "Creality K2 Plus Combo", product: 2, text: "350mm角、ノズル350℃・ベッド120℃・チャンバー最大60℃、CFS付き。本体は32〜35kg（公式ページにより表記が異なる）で、設置場所を選びます。" }
+    r_pro: { result: "Creality K2 Pro Combo", product: 1, text: "300mm角、チャンバー最大60℃、CFS付き。本体は23.7kgで、K2 Plusより軽く価格も低めです。ノズルは最高300℃・ベッドは110℃までです。" }
+    r_plus: { result: "Creality K2 Plus Combo", product: 2, text: "350mm角、ノズル350℃・ベッド120℃・チャンバー最大60℃、CFS付き。本体は32〜35kg（公式ページにより表記が異なる）で、設置場所を選びます。一辺350mmを超える部品は一体では造形できません。" }
   note: "※部品の寸法には、ブリムやサポート材のためにひと回り余裕を見込んでください。"
 ---
 

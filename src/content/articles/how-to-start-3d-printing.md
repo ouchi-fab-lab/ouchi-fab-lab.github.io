@@ -3,7 +3,7 @@ title: 3Dプリンターの始め方｜FDMと光造形の違いと、最初に�
 slug: how-to-start-3d-printing
 description: これから3Dプリンターを始める人向けに、FDM（熱溶解積層）方式と光造形方式の違い、最初にそろえるもの、データの入手から造形までの流れ、安全上の注意、初期費用の目安を整理します。
 date: 2026-12-01
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年11月30日"
 category: beginners-guide
 type: guide
@@ -79,9 +79,9 @@ quickPicks:
   - label: FDM方式で小物から始めたい
     product: 1
     reason: 2万円台後半から始められ、PLA・PETG・TPUが推奨材料で材料選びに迷いにくい
-  - label: 20cmを超えるものも作りたい
+  - label: 18cmを超えるものも作りたい
     product: 2
-    reason: 4万円台で25cm角を超える造形サイズ。AMS liteによる多色化にも対応
+    reason: 4万円台で25cm角を超える造形サイズ。AMS liteによる多色化にも対応。造形は一辺256mmまで
   - label: 小さく精密なフィギュアを作りたい
     product: 3
     reason: 光造形の入門機として3万円以下。洗浄と二次硬化の用品は別に必要
@@ -90,10 +90,10 @@ flow:
   start: q1
   nodes:
     q1: { q: "作りたいものは、小さく精密なフィギュアやミニチュアとはっきり決まっている？", yes: r_resin, no: q2 }
-    q2: { q: "20cmを超えるものも作りたい？", yes: r_a1, no: r_mini }
+    q2: { q: "18cmを超えるものも作りたい？", yes: r_a1, no: r_mini }
     r_resin: { result: "光造形：ANYCUBIC Photon Mono 4", product: 3, text: "レジンと洗浄・二次硬化の用品が別に必要で、手袋・保護メガネも必要です（保護具の一部は同梱）。換気と廃液処理の環境が整うかを先に確かめてください。" }
-    r_a1: { result: "FDM：Bambu Lab A1", product: 2, text: "25cm角を超える造形サイズ。PLA・PETG・TPUが推奨材料で、後からAMS liteを追加できます。" }
-    r_mini: { result: "FDM：Bambu Lab A1 mini", product: 1, text: "小物から始めるならこの1台。後からAMS liteを追加して4色の多色造形に広げられます。" }
+    r_a1: { result: "FDM：Bambu Lab A1", product: 2, text: "25cm角を超える造形サイズ。PLA・PETG・TPUが推奨材料で、後からAMS liteを追加できます。造形サイズは一辺256mmまでです。開放型のため、ABS・ASAには向きません。" }
+    r_mini: { result: "FDM：Bambu Lab A1 mini", product: 1, text: "小物から始めるならこの1台。後からAMS liteを追加して4色の多色造形に広げられます。造形は18cm角まで。開放型のため、ABS・ASAには向きません。" }
   note: "※作りたいものが決まっていなければ、FDM方式から始めるのが一般的です。"
 ---
 
@@ -238,7 +238,7 @@ FDM方式なら、1作品の原価は「材料費＋電気代」で計算でき�
 
 ## 最初の1台におすすめの機種と材料
 
-FDM方式で小物から始めるならA1 mini、20cmを超えるものも作りたいならA1が候補です。どちらもPLA・PETG・TPUが推奨材料で、後から多色ユニット（AMS lite）を追加できます。小さく精密なフィギュアを作りたい人には、光造形のPhoton Mono 4という選択肢があります。材料は、練習用にはg単価の安いELEGOO PLA、Bambu Labの多色ユニットで自動認識を使いたいならRFID対応のBambu Lab PLA ベーシックが合います。
+FDM方式で小物から始めるならA1 mini、18cmを超えるものも作りたいならA1が候補です。どちらもPLA・PETG・TPUが推奨材料で、後から多色ユニット（AMS lite）を追加できます。小さく精密なフィギュアを作りたい人には、光造形のPhoton Mono 4という選択肢があります。材料は、練習用にはg単価の安いELEGOO PLA、Bambu Labの多色ユニットで自動認識を使いたいならRFID対応のBambu Lab PLA ベーシックが合います。
 
 <!-- PRODUCTS -->
 

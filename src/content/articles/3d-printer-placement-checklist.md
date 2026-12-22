@@ -3,7 +3,7 @@ title: 3Dプリンターの置き場所と設置チェックリスト｜騒音�
 slug: 3d-printer-placement-checklist
 description: 3Dプリンターを買う前に決めておきたい置き場所を、設置面積（メーカー公開の寸法から計算）、重さと台、騒音と振動、臭いと換気、電源と火災の備えに分けて整理。米国のEPA・NIOSH・米国肺協会の資料の範囲で考える換気の考え方と、設置チェックリストつき。
 date: 2026-12-03
-updated: 2026-12-16
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: beginners-guide
 type: guide
@@ -51,11 +51,11 @@ quickPicks:
   - label: "机の上を広く取れない"
     name: "Bambu Lab A1 mini"
     affiliate: { amazon: "B0CRYJBKQQ" }
-    reason: "幅347×奥行き315mm・5.5kg。この記事の6機種で設置面積が最も小さい"
+    reason: "幅347×奥行き315mm・5.5kg。この記事の6機種で設置面積が最も小さい。動作時は奥行き約390mmが必要"
   - label: "もう少し広い台がある"
     name: "Bambu Lab A1"
     affiliate: { amazon: "B0D17TMWFB" }
-    reason: "幅465×奥行き410mm・8.3kg。設置面積はA4用紙の約3.1倍"
+    reason: "幅465×奥行き410mm・8.3kg。設置面積はA4用紙の約3.1倍。ベッドが前後に動くため、動作時は奥行き約695mmが必要"
   - label: "火災への備えに"
     product: 1
     reason: "煙を検知する電池式の住宅用火災警報器。配線工事なしで取り付けられる形式"
