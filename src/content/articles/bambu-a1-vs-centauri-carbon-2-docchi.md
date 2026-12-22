@@ -3,7 +3,7 @@ title: Bambu Lab A1 と ELEGOO Centauri Carbon 2 はどっち？開放型と密�
 slug: bambu-a1-vs-centauri-carbon-2-docchi
 description: 同じ256mm角を造形できるBambu Lab A1とELEGOO Centauri Carbon 2。開放型と密閉型の違いを、動作時に必要な奥行き、重さ、ABS・ASAへの対応、多色ユニットを付けたときの寸法、消費電力の公開状況で比べ、どっちを選ぶかを整理します。
 date: 2026-12-16
-updated: 2026-12-20
+updated: 2026-12-23
 category: 3d-printers
 type: comparison
 tags: [Bambu Lab, A1, ELEGOO, Centauri Carbon 2, 比較]
@@ -79,6 +79,8 @@ Bambu Lab A1とELEGOO Centauri Carbon 2は、どちらも256mm角まで造形で
 - **奥行き約70cmを空けておけるか**：空けられないなら、ベッドが外に出ない**Centauri Carbon 2**
 
 どちらにも当てはまらず、PLAやPETGで作るのが中心なら、軽くて消費電力も公開されている**A1**が扱いやすい候補です。
+
+2026年12月2〜3日に確認した価格は、A1が約43,000円、Centauri Carbon 2が約56,000円で、差は約13,000円でした（どちらも値下げ中の表示です。今の価格は商品ページで）。
 
 <!-- QUICKPICKS -->
 
@@ -192,6 +194,8 @@ Centauri Carbon 2は、平均の値が公開されていません。仕様にあ
 3. 使いたい材料が、メーカーの最新の対応表に入っているか
 4. 単体か、多色ユニット付きのComboか（商品名が似ているため、間違えやすい）
 :::
+
+単体の購入ボタン：[Bambu Lab A1](#p-1)／[ELEGOO Centauri Carbon 2](#p-2)
 
 ## どちらも選ばなくてよいケース
 
