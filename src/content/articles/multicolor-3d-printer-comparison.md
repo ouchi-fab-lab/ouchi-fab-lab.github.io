@@ -3,7 +3,7 @@ title: 多色印刷できる3Dプリンターおすすめ比較｜AMS・CFS・�
 slug: multicolor-3d-printer-comparison
 description: 多色印刷に対応した3Dプリンター6機種を、多色ユニットの方式（AMS lite・AMS 2 Pro・CFS・IFS・CANVAS）、色数、単体とComboの価格差、色替えで捨てる材料（パージ）を含めた1作品の原価で比較します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: 3d-printers
 type: comparison
@@ -106,7 +106,7 @@ flow:
     r_mini: { result: "Bambu Lab A1 mini Combo", product: 1, text: "5万円以下で4色。本体とAMS liteの電力の公開値もそろっています。" }
     r_ad5x: { result: "FLASHFORGE AD5X", product: 3, text: "多色ユニット（IFS）が本体と一体。日本正規代理店の出品です。" }
     r_a1: { result: "Bambu Lab A1 Combo", product: 2, text: "A1 mini Comboと同じAMS liteで、造形サイズが256mm角と大きくなります。" }
-    r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "密閉型CoreXYで4色。単体との差額は約1.2万円です。" }
+    r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "密閉型CoreXYで4色。単体との差額は約1.2万円です。TPUはCANVASを通した印刷に対応していません。" }
     r_p2s: { result: "Bambu Lab P2S Combo", product: 5, text: "AMS 2 Proは増設でき、乾燥機能付き。単体との差額は約3.6万円です。" }
     r_k2: { result: "Creality K2 Pro Combo", product: 6, text: "300mm角とチャンバー加熱。CFSを最大4台つなぐと16色まで増やせます。" }
   note: "※色替えの多いモデルほど、捨てる材料（パージ）と造形時間が増えます。"
@@ -156,7 +156,7 @@ flow:
 | AMS lite | A1 mini Combo、A1 Combo | 4色 | 4色 | 本体の横に置くスタンド型。動作時の電力3.69W |
 | AMS 2 Pro | P2S Combo | 4色 | 最大20色（商品ページの表記） | 箱型で乾燥機能付き。乾燥中は80W |
 | IFS | AD5X | 4色 | 公式仕様に拡張の記載なし | 本体と一体型 |
-| CANVAS | Centauri Carbon 2 Combo | 4色 | 公式仕様に拡張の記載なし | 本体への取り付けブラケットが付属。繊維強化フィラメントにも対応 |
+| CANVAS | Centauri Carbon 2 Combo | 4色 | 公式仕様に拡張の記載なし | 本体への取り付けブラケットが付属。繊維強化フィラメントにも対応。TPUはCANVAS経由の印刷に非対応 |
 | CFS | K2 Pro Combo | 4色 | 最大16色（4台） | 本体の上に載せる箱型。CFSの定格電力20W |
 
 ※電力は、AMS lite・AMS 2 ProはBambu Lab公式Wikiの公開値、CFSはCreality公式ストアの定格電力の値で、定義が異なります。
@@ -237,7 +237,7 @@ flow:
 
 **色数を増やすほど得だと考えてしまう。** 色数が増えると色替えの回数が増え、捨て材と造形時間が増えます。最初は2〜3色のデザインで、スライサーが表示する捨て材の量に慣れるのがおすすめです。
 
-**TPUなど柔らかい材料を多色ユニットに通してしまう。** 多色ユニットで使える材料は機種ごとに決まっています。たとえばAnycubicの多色ユニットのように、柔らかいTPUは多色ユニットを通さず本体へ直接送るよう案内しているメーカーもあります。各メーカーの対応材料の一覧を確かめてから装填してください。
+**TPUなど柔らかい材料を多色ユニットに通してしまう。** 多色ユニットで使える材料は機種ごとに決まっています。たとえばELEGOOのCANVASやAnycubicの多色ユニットのように、柔らかいTPUは多色ユニットを通さず本体へ直接送るよう案内しているメーカーもあります。各メーカーの対応材料の一覧を確かめてから装填してください。
 
 **純正以外のスプールが多色ユニットに合わない。** スプールの幅や直径、紙製のスプールの縁などが原因で、送り出しがうまくいかないことがあります。メーカーが対応スプールの条件や、アダプターの造形データを案内している場合は、それに従います。
 

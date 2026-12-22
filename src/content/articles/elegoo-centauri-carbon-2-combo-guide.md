@@ -84,7 +84,7 @@ flow:
     q2: { q: "最初から4色の多色造形をしたい？", yes: q5, no: r_single }
     q4: { q: "多色造形をしたい？", yes: q5, no: r_a1 }
     q5: { q: "増設や乾燥機能も1台でまとめたい？", yes: r_p2s, no: r_combo }
-    r_combo: { result: "ELEGOO Centauri Carbon 2 Combo", product: 1, text: "密閉型CoreXYにCANVAS（4色）付き。販売先ごとの価格と、出荷時期を確認してください。本体は500×480×743mm・19.35kgです。" }
+    r_combo: { result: "ELEGOO Centauri Carbon 2 Combo", product: 1, text: "密閉型CoreXYにCANVAS（4色）付き。販売先ごとの価格と、出荷時期を確認してください。本体は500×480×743mm・19.35kgです。TPUはCANVASを通した印刷に対応していません。" }
     r_single: { result: "ELEGOO Centauri Carbon 2（単体）", product: 2, text: "単色から始め、CANVASは別売りです（公式ストアの表記）。" }
     r_a1: { label: "この使い方なら", result: "開放型でも足りるかもしれません", text: "PLA・PETGの単色の小物なら、A1 miniなど開放型の小型機でも足りることがあります。ABS・ASAは対象外です。", product: 4 }
     r_p2s: { result: "Bambu Lab P2S Combo", product: 3, text: "AMS 2 Proに乾燥機能があり、増設もできます。価格は約4.8万円高くなります。" }
@@ -140,9 +140,9 @@ ELEGOO公式ストア（ELEGOO JP）の仕様ページから、主な項目を�
 | 公式ページ | 「最適」 | その他 |
 |---|---|---|
 | 単体のページ | PLA・PETG・TPU・PLA-CF | 推奨: ABS・ASA・PET・PETG-CF・PC・PAなど |
-| Comboのページ | PLA・PETG・ABS・ASA | 対応可能: TPU・PC・PA・PET・繊維強化フィラメント |
+| Comboのページ | PLA・PETG・ABS・ASA | 対応可能: TPU（CANVASは通さず、直接送る場合）・PC・PA・PET・繊維強化フィラメント |
 
-どちらがより正確かは、当サイトでは判断できません。購入前に、使いたい材料がメーカーの対応表に入っているかを確認してください。また、CANVASを通してTPUなど柔らかい材料を使えるかは、公式ページから読み取れませんでした。
+どちらがより正確かは、当サイトでは判断できません。購入前に、使いたい材料がメーカーの対応表に入っているかを確認してください。また、ELEGOOの公式Wikiは、TPUはCANVASを通した印刷に対応していないとしています（チューブ内で曲がり、詰まりや印刷の失敗につながるため）。TPUを使うときは、公式Wikiの手順で、CANVASの通信ケーブルを抜き、TPU用アダプターを付けて印刷します（2026年12月23日確認）。
 
 ### ヒーターのないチャンバー
 
@@ -234,7 +234,7 @@ Centauri Carbon 2のComboと単体に加えて、同じ256mm角・4色のP2S Com
 | こんな人 | 判断 | 理由 |
 |---|---|---|
 | 256mm角の密閉型で、ノズル350℃の余裕が欲しい | 向く | 公式の最高温度は350℃ |
-| 4色の多色造形をしたい | Comboが向く | CANVAS付き。単体ではCANVASは別売り |
+| 4色の多色造形をしたい | Comboが向く | CANVAS付き。TPUはCANVASを通せません。単体ではCANVASは別売り |
 | 平均消費電力を調べて電気代を管理したい | 向きにくい | 平均消費電力は未公開 |
 | 乾燥機能付きの多色ユニットや、5色以上の増設が必要 | 他機種と比べる | CANVASは増設の記載が公式仕様にない。P2S Comboは乾燥機能付き・増設可 |
 | 机の上に小さく置きたい | 向きにくい | Comboは500×480×743mm・19.35kg |
@@ -283,7 +283,7 @@ A. 当サイトでは、Amazon.co.jpに初代の本体の出品を確認でき�
 
 ## まとめ
 
-- Centauri Carbon 2は、256mm角・密閉型CoreXY・ノズル350℃の機種。単体とComboの本体仕様は同じで、Comboにはさらに多色ユニットCANVAS（4色）が付く。
+- Centauri Carbon 2は、256mm角・密閉型CoreXY・ノズル350℃の機種。単体とComboの本体仕様は同じで、Comboにはさらに多色ユニットCANVAS（4色）が付く。TPUはCANVASを通した印刷に対応していません。
 - 速度は「最大500mm/s」より、推奨値（250mm/s）も公開している点を見る。
 - 価格はAmazon.co.jpと公式ストアで違う。Combo−単体の差は、Amazon.co.jpで約1.2万円、公式ストアで5,000円。購入時に両方を確認する。
 - 平均消費電力は未公開で、電気代は試算していない。多色造形の原価は、電気代より捨て材の量で決まる。
