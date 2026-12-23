@@ -282,7 +282,7 @@ A. 420mm角のベッドが前後に動くため、揺れにくい丈夫な台に
 
 - 必要な造形サイズは「一番大きい部品＋余裕」で決める。250mm以下なら大型機は不要。
 - 安く大きく作るなら、420mm角のNeptune 4 Max（¥56,000前後）かKobra 3 Max V2（¥70,000前後）。動作時の奥行きと床面積に注意。
-- 床面積を抑え、ABS・ASAも使いたいなら、CoreXYで密閉型のK2 Pro Combo（300mm角）、Kobra S1 Max・K2 Plus Combo（350mm角）。
+- 床面積を抑え、ABS・ASAも使いたいなら、CoreXYで密閉型の[K2 Pro Combo](amazon:B0FKBJL9TG)（300mm角）、[Kobra S1 Max](amazon:B0GGBJG8Z2)・[K2 Plus Combo](amazon:B0DRXKK2N3)（350mm角）。
 - 大きな造形は材料費と失敗の損失も大きい。スライサーの見積もりとテスト造形で確かめてから始める。
 
 多色で大きなものを作りたい場合は[多色印刷できる3Dプリンターのおすすめ比較](/articles/multicolor-3d-printer-comparison/)、電気代の計算方法は[3Dプリンターの電気代の記事](/articles/3d-printer-electricity-cost/)で解説しています。

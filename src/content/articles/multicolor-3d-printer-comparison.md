@@ -284,8 +284,8 @@ A. 材料の組み合わせは機種ごとに対応が違います。サポー�
 ## まとめ
 
 - 多色ユニットは、1本のノズルでフィラメントを切り替える方式。色替えのたびに材料を捨てる（パージ）ため、色替えの多いモデルほど材料と時間が増える。
-- 安く4色を試すならA1 mini Combo、多色ユニット一体型ならAD5X、25cm角でPLA中心ならA1 Combo。
-- ABS・ASAも使うなら密閉型。差額の小さいCentauri Carbon 2 Combo、増設と乾燥機能を重視するならP2S Combo、30cm角ならK2 Pro Combo。
+- 安く4色を試すなら[A1 mini Combo](amazon:B0CRYZWJLG)、多色ユニット一体型なら[AD5X](amazon:B0FC63K6ZQ)、25cm角でPLA中心なら[A1 Combo](amazon:B0D17V4SKM)。
+- ABS・ASAも使うなら密閉型。差額の小さい[Centauri Carbon 2 Combo](amazon:B0G52435RH)、増設と乾燥機能を重視するなら[P2S Combo](amazon:B0FT818HCH)、30cm角なら[K2 Pro Combo](amazon:B0FKBJL9TG)。
 - 多色造形の原価は、電気代より捨て材の量で決まる。スライサーの見積もりで単色との差を確かめる習慣をつける。
 
 ABS・ASAを使う前提で密閉型を比べたい場合は[密閉型3Dプリンターのおすすめ比較](/articles/enclosed-3d-printer-comparison/)、これから始める人が最初にそろえるものは[3Dプリンターの始め方](/articles/how-to-start-3d-printing/)で解説しています。

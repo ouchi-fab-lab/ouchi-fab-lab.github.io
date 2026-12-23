@@ -298,10 +298,10 @@ A. 2026年11月30日時点では、Amazon.co.jpに販売元が「Bambu Japan」�
 
 ## まとめ
 
-- 小物中心で安く始めるならA1 mini、多色も試したいならA1 mini Combo。
-- 25cm角クラスを4万円台で選ぶならA1、CoreXYの開放型ならAdventurer 5M。
-- ABS・ASAも使いたいなら密閉型。7万円前後ならCentauri Carbon 2 Combo、多色ユニットと材料対応の広さを重視するならP2S Combo。Centauri Carbon 2 Comboの仕様と注意点は[くわしい記事](/articles/elegoo-centauri-carbon-2-combo-guide/)で読み解いています。
-- 30cm以上の大物を一体で作りたいならK2 Pro Combo、さらに大きくするならK2 Plus Combo。
+- 小物中心で安く始めるなら[A1 mini](amazon:B0CRYJBKQQ)、多色も試したいなら[A1 mini Combo](amazon:B0CRYZWJLG)。
+- 25cm角クラスを4万円台で選ぶなら[A1](amazon:B0D17TMWFB)、CoreXYの開放型なら[Adventurer 5M](amazon:B0DJGDFFLS)。
+- ABS・ASAも使いたいなら密閉型。7万円前後なら[Centauri Carbon 2 Combo](amazon:B0G52435RH)、多色ユニットと材料対応の広さを重視するなら[P2S Combo](amazon:B0FT818HCH)。Centauri Carbon 2 Comboの仕様と注意点は[くわしい記事](/articles/elegoo-centauri-carbon-2-combo-guide/)で読み解いています。
+- 30cm以上の大物を一体で作りたいなら[K2 Pro Combo](amazon:B0FKBJL9TG)、さらに大きくするなら[K2 Plus Combo](amazon:B0DRXKK2N3)。
 
 PLAで小物を作る範囲なら、1作品の原価は機種による差が小さく、材料費が大半を占めます。電気代の詳しい試算は[3Dプリンターの電気代の記事](/articles/3d-printer-electricity-cost/)、FDM方式と光造形方式の違いや最初にそろえるものは[3Dプリンターの始め方の記事](/articles/how-to-start-3d-printing/)で解説しています。
 
