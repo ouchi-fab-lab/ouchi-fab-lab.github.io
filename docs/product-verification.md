@@ -15,7 +15,7 @@
 | Bambu Lab P2S Combo（AMS 2 Pro付き） | 確認済み | B0FT818HCH | ￥115,999 | ¥116,000前後 | Bambu Japan / 在庫あり / 3Dプリンタ本体 |
 | Creality K2 Pro Combo | 確認済み | B0FKBJL9TG | ￥119,900 | ¥120,000前後 | Creality公式ストア / 在庫あり / 3Dプリンタ本体 |
 | Creality K2 Plus Combo | 確認済み | B0DRXKK2N3 | ￥179,900 | ¥180,000前後 | Creality公式ストア / 在庫あり / 3Dプリンタ本体 |
-| ELEGOO Centauri Carbon 2 | 確認済み（記事では未使用） | B0GYYL7PP8 | ￥56,099 | ¥56,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 |
+| ELEGOO Centauri Carbon 2 | 確認済み（bambu-a1-vs-centauri-carbon-2-docchi で使用） | B0GYYL7PP8 | ￥56,099 | ¥56,000前後 | ELEGOO Official JP / 在庫あり / 3Dプリンタ本体 |
 | ELEGOO Centauri Carbon 2 Combo | 確認済み | B0G52435RH | ￥67,992 | ¥68,000前後 | ELEGOO Official JP / 残り15点 / 3Dプリンタ本体 |
 | FLASHFORGE Adventurer 5M | 確認済み | B0DJGDFFLS | ￥39,999 | ¥40,000前後 | APPLE TREE株式会社（日本正規代理店） / 通常2〜3日以内に発送 / 3Dプリンタ本体 |
 | FLASHFORGE Adventurer 5M（別出品） | 確認済み（記事では未使用） | B0CS9JKL3M | ￥36,999 | — | Voxelab Official JP / 在庫あり。正規代理店の出品を優先 |

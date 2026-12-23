@@ -226,7 +226,7 @@ A. 公開されている造形サイズは、どちらも256×256×256mmです�
 ## まとめ
 
 - 作れる大きさと最大速度は同じ。決め手は**材料**と**置ける奥行き**
-- **ABS・ASAを使う、奥行き約70cmを取れない** → [Centauri Carbon 2](amazon:B0G52435RH)
+- **ABS・ASAを使う、奥行き約70cmを取れない** → [Centauri Carbon 2](amazon:B0GYYL7PP8)
 - **PLA・PETGが中心で、軽い本体がいい、電気代を見積もりたい** → [A1](amazon:B0D17TMWFB)
 - 4色にすると、A1は横に、Centauri Carbon 2は上に大きくなる
 
