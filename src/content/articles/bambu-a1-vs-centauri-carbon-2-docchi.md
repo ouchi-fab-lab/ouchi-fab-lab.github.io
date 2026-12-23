@@ -66,8 +66,8 @@ flow:
     q4: { q: "最初から4色で造形したい？", yes: r_cc2c, no: r_cc2 }
     r_a1: { result: "Bambu Lab A1", product: 1, text: "PLA・PETG・TPUが中心なら候補です。多色は後からAMS liteを追加できます。" }
     r_a1c: { result: "Bambu Lab A1 Combo", product: 3, text: "AMS liteを横に置くため、幅680mmも必要です。" }
-    r_cc2: { result: "ELEGOO Centauri Carbon 2", product: 2, text: "密閉型で、ベッドは本体の中で動きます。ABS・ASAを使うときは、フィルターがあっても換気してください。" }
-    r_cc2c: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "幅500×奥行480×高さ743mm。上に棚がある場所では高さに注意してください。" }
+    r_cc2: { result: "ELEGOO Centauri Carbon 2", product: 2, text: "密閉型で、ベッドは本体の中で動きます。ABS・ASAを使うときは、フィルターがあっても換気してください。大きなABSの部品を作る予定なら、庫内を加熱できる機種とも比べてください（CC2の公式仕様にヒーターの記載は見当たりません）。" }
+    r_cc2c: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "幅500×奥行480×高さ743mm。上に棚がある場所では高さに注意してください。大きなABSの部品を作る予定なら、庫内を加熱できる機種とも比べてください（CC2の公式仕様にヒーターの記載は見当たりません）。" }
   note: "※メーカー公開値をもとにした分け方です。"
 ---
 

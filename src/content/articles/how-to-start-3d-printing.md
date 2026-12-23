@@ -81,7 +81,7 @@ quickPicks:
     reason: 2万円台後半から始められ、PLA・PETG・TPUが推奨材料で材料選びに迷いにくい
   - label: 18cmを超えるものも作りたい
     product: 2
-    reason: 4万円台で25cm角を超える造形サイズ。AMS liteによる多色化にも対応。造形は一辺256mmまで
+    reason: 4万円台で造形は一辺256mmまで。ベッドが前後に動くので、奥行き約70cmの置き場所が必要
   - label: 小さく精密なフィギュアを作りたい
     product: 3
     reason: 光造形の入門機として3万円以下。洗浄と二次硬化の用品は別に必要
@@ -92,7 +92,7 @@ flow:
     q1: { q: "作りたいものは、小さく精密なフィギュアやミニチュアとはっきり決まっている？", yes: r_resin, no: q2 }
     q2: { q: "18cmを超えるものも作りたい？", yes: r_a1, no: r_mini }
     r_resin: { result: "光造形：ANYCUBIC Photon Mono 4", product: 3, text: "レジンと洗浄・二次硬化の用品が別に必要で、手袋・保護メガネも必要です（保護具の一部は同梱）。換気と廃液処理の環境が整うかを先に確かめてください。" }
-    r_a1: { result: "FDM：Bambu Lab A1", product: 2, text: "25cm角を超える造形サイズ。PLA・PETG・TPUが推奨材料で、後からAMS liteを追加できます。造形サイズは一辺256mmまでです。開放型のため、ABS・ASAには向きません。" }
+    r_a1: { result: "FDM：Bambu Lab A1", product: 2, text: "25cm角を超える造形サイズ。PLA・PETG・TPUが推奨材料で、後からAMS liteを追加できます。造形サイズは一辺256mmまでです。開放型のため、ABS・ASAには向きません。動かすには奥行き約695mmが要ります。これより大きい物を一体で作りたい場合は、この図の機種では作れません。" }
     r_mini: { result: "FDM：Bambu Lab A1 mini", product: 1, text: "小物から始めるならこの1台。後からAMS liteを追加して4色の多色造形に広げられます。造形は18cm角まで。開放型のため、ABS・ASAには向きません。" }
   note: "※作りたいものが決まっていなければ、FDM方式から始めるのが一般的です。"
 ---
