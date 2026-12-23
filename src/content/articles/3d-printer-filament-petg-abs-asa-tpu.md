@@ -3,7 +3,7 @@ title: PETG・ABS・ASA・TPUフィラメントの違いと選び方｜対応機
 slug: 3d-printer-filament-petg-abs-asa-tpu
 description: PLAの次に選ぶPETG・ABS・ASA・TPUを、ノズル・ベッド温度、耐熱・衝撃・強度の相対評価、必要な本体（開放型か密閉型か）、50gあたりの材料費で比較。手持ちの3Dプリンターで使えるかの見分け方も整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-23
 priceCheckedOn: "2026年12月2日"
 category: filament
 type: comparison
@@ -155,11 +155,11 @@ PETGのノズル温度は、本体メーカーの資料（240〜270℃）とフ�
 |---|---|---|---|
 | Bambu Lab A1 mini・A1（開放型） | 推奨（Ideal） | 非推奨（Not Recommended） | 推奨（Ideal）。ただしAMS liteには非対応 |
 | Creality Ender-3 V3 Neo（開放型） | 推奨 | 密閉型が必要と公式FAQに記載 | TPU 90A・95Aが推奨材料。CFS nanoには非対応 |
-| Creality SPARKX i7（開放型） | 公式FAQで確認できず | 非推奨と公式FAQに記載 | 公式FAQで確認できず |
-| FLASHFORGE Adventurer 5M（開放型） | 商品名で「PLA・PETG対応」 | 商品名に記載なし | 商品名に記載なし |
+| Creality SPARKX i7（開放型） | 対応（公式FAQ） | 非推奨と公式FAQに記載 | 硬度90A以上に対応（CFS lite経由は64D以上） |
+| FLASHFORGE Adventurer 5M（開放型） | 対応（日本公式） | 日本公式の対応材料にない | 0.6/0.8mmノズル推奨（日本公式） |
 | 密閉型（Bambu Lab P2S、ELEGOO Centauri Carbon 2など） | 対応 | 対応材料に入っている（メーカー公開値） | 機種の仕様を確認 |
 
-※「確認できず」とした欄は、当サイトが公式資料で明確な記載を確認できなかった項目です。購入前に本体メーカーの対応材料表を確かめてください。
+※SPARKX i7はCreality公式フォーラムのFAQ、Adventurer 5Mは日本公式サイトの表記です。購入前に本体メーカーの対応材料表を確かめてください。
 
 開放型の機種でABS・ASAが推奨されない理由は、Crealityの公式FAQが具体的に説明しています。開放型は熱が周囲に逃げやすく、反りや割れが起きやすいうえ、ABS・ASAの造形中に出る刺激臭のあるガスが直接空気中に出るためです。機種ごとの対応材料は、[家庭用3Dプリンターのおすすめ比較](/articles/home-3d-printer-comparison/)と[密閉型3Dプリンターのおすすめ比較](/articles/enclosed-3d-printer-comparison/)で扱っています。
 
