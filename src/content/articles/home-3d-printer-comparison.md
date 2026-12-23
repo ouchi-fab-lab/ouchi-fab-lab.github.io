@@ -113,26 +113,26 @@ quickPicks:
   - label: ABS・ASAも使いたい
     product: 7
     reason: 密閉型CoreXY・ノズル350℃・4色印刷を7万円前後で両立している
-  - label: 30cm以上の大物を一体で作りたい
+  - label: 25cmを超える大物を一体で作りたい
     product: 5
-    reason: 300mm角の造形サイズとチャンバー加熱（最大60℃）を12万円前後で両立している
-  - label: 18cmを超える物も作りたい（30cm未満）
+    reason: 300mm角とチャンバー加熱（最大60℃）で12万円前後。大きく重いので置き場所を先に確認（本体23.7kg、Combo時の高さ850mm）
+  - label: 18cmより大きい物も作りたい（25cm角まで）
     product: 3
     reason: 256mm角で約4.3万円（2026年11月30日確認、セール時の価格）。ベッドが前後に動くので、動かすには奥行き約70cmが要る（公式Wiki）
 flow:
   title: あなたに合う家庭用3Dプリンターはどれ？
   start: q1
   nodes:
-    q1: { q: "30cm以上の大物を、分割せずに一体で作りたい？", yes: r_k2, no: q2 }
+    q1: { q: "一辺が25cmを超える物を、分割せずに一体で作りたい？", yes: r_k2, no: q2 }
     q2: { q: "ABSやASAも使いたい？（耐熱性や屋外での耐候性が欲しい）", yes: q3, no: q4 }
     q3: { q: "予算は7万円前後に抑えたい？", yes: r_cc2, no: r_p2s }
-    q4: { q: "主に作りたいものは？", options: [{ label: "小物を単色で", next: r_mini }, { label: "小物を多色で", next: r_minicombo }, { label: "20cmを超えるものも", next: r_a1 }] }
+    q4: { q: "主に作りたいものは？", options: [{ label: "小物を単色で", next: r_mini }, { label: "小物を多色で", next: r_minicombo }, { label: "18cmを超えるものも", next: r_a1 }] }
     r_k2: { result: "Creality K2 Pro Combo / K2 Plus Combo", product: [5, 6], text: "300mm角の造形サイズとチャンバー加熱。さらに大きくするなら350mm角のK2 Plus Comboです。" }
     r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 7, text: "密閉型CoreXY・ノズル350℃・4色印刷を7万円前後で両立しています。" }
     r_p2s: { result: "Bambu Lab P2S Combo", product: 4, text: "密閉型・VOC（カーボン）＋粒子状物質フィルター付きで、多色ユニットAMS 2 Proが付属。対応材料が広い1台です。" }
     r_mini: { result: "Bambu Lab A1 mini", product: 1, text: "2万円台後半で、必要になった時点でAMS liteを追加して多色化できます。" }
     r_minicombo: { result: "Bambu Lab A1 mini Combo", product: 2, text: "5万円以下で4色の多色造形まで一度にそろいます。" }
-    r_a1: { result: "Bambu Lab A1 / FLASHFORGE Adventurer 5M", product: [3, 8], text: "4万円前後で220〜256mm角。A1は後から多色化でき、Adventurer 5MはCoreXY構造です。" }
+    r_a1: { result: "Bambu Lab A1 / FLASHFORGE Adventurer 5M", product: [3, 8], text: "4万円前後で220〜256mm角。A1は後から多色化できますが、ベッドが前後に動くため奥行き約70cmが要ります。Adventurer 5MはCoreXY構造です。" }
   note: "※質問は記事の「用途別の選び方」と「まとめ」を短くしたものです。設置スペースと重さは本文で確認してください。"
 ---
 
@@ -248,7 +248,7 @@ ABS・ASAは造形中に臭いや揮発性有機化合物（VOC）が出るた�
 | 大きめのものを単色で作りたい | [A1](#p-3)、[Adventurer 5M](#p-8) | 4万円前後で220〜256mm角。A1は後から多色化、5MはCoreXY構造 |
 | ABS・ASAも使いたい、予算は7万円前後 | [Centauri Carbon 2 Combo](#p-7) | 密閉型CoreXY・ノズル350℃・4色印刷を7万円前後で両立 |
 | 材料も多色も妥協したくない | [P2S Combo](#p-4) | 密閉型・フィルター付き・多色ユニット付属で、対応材料が広い |
-| 30cm以上の大物を一体で作りたい | [K2 Pro Combo](#p-5)、[K2 Plus Combo](#p-6) | 300〜350mm角の造形サイズとチャンバー加熱 |
+| 25cmを超える大物を一体で作りたい | [K2 Pro Combo](#p-5)、[K2 Plus Combo](#p-6) | 300〜350mm角の造形サイズとチャンバー加熱 |
 
 ## つまずきポイント
 
@@ -301,7 +301,7 @@ A. 2026年11月30日時点では、Amazon.co.jpに販売元が「Bambu Japan」�
 - 小物中心で安く始めるなら[A1 mini](amazon:B0CRYJBKQQ)、多色も試したいなら[A1 mini Combo](amazon:B0CRYZWJLG)。
 - 25cm角クラスを4万円台で選ぶなら[A1](amazon:B0D17TMWFB)、CoreXYの開放型なら[Adventurer 5M](amazon:B0DJGDFFLS)。
 - ABS・ASAも使いたいなら密閉型。7万円前後なら[Centauri Carbon 2 Combo](amazon:B0G52435RH)、多色ユニットと材料対応の広さを重視するなら[P2S Combo](amazon:B0FT818HCH)。Centauri Carbon 2 Comboの仕様と注意点は[くわしい記事](/articles/elegoo-centauri-carbon-2-combo-guide/)で読み解いています。
-- 30cm以上の大物を一体で作りたいなら[K2 Pro Combo](amazon:B0FKBJL9TG)、さらに大きくするなら[K2 Plus Combo](amazon:B0DRXKK2N3)。
+- 25cmを超える大物を一体で作りたいなら[K2 Pro Combo](amazon:B0FKBJL9TG)、さらに大きくするなら[K2 Plus Combo](amazon:B0DRXKK2N3)。
 
 PLAで小物を作る範囲なら、1作品の原価は機種による差が小さく、材料費が大半を占めます。電気代の詳しい試算は[3Dプリンターの電気代の記事](/articles/3d-printer-electricity-cost/)、FDM方式と光造形方式の違いや最初にそろえるものは[3Dプリンターの始め方の記事](/articles/how-to-start-3d-printing/)で解説しています。
 
