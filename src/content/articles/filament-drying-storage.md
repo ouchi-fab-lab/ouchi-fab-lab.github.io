@@ -3,7 +3,7 @@ title: フィラメントの乾燥と保管｜乾燥機は必要？ 湿気の影
 slug: filament-drying-storage
 description: 3Dプリンターのフィラメントが湿気を吸うと何が起きるか、乾燥が必要な場面、材料別の乾燥温度と時間の目安、乾燥の電気代、ドライボックス・真空袋・乾燥剤による保管方法の選び方を、メーカーの公開情報にもとづいて整理します。
 date: 2026-12-01
-updated: 2026-12-15
+updated: 2026-12-25
 priceCheckedOn: "2026年12月1日"
 category: filament
 type: guide
@@ -202,7 +202,7 @@ Bambu Labの公式Wiki「Filament Drying Recommendations」では、すべての
 どの条件でも、標準の作品（PLA 50g、材料費100円）1つ分より小さい金額です。
 :::
 
-3Dプリンター本体の電気代と原価の考え方は[3Dプリンターの電気代の記事](/articles/3d-printer-electricity-cost/)で解説しています。ワットチェッカーの種類と選び方は、当サイトと同じ運営者のサイト「おうちクラウド Lab」の[自宅サーバーの消費電力を測る方法とワットチェッカー比較](https://ouchicloudlab.github.io/articles/watt-checker-home-server-power-measurement/)で説明しています（自宅サーバー向けの記事ですが、計測方式の違いは共通です）。
+3Dプリンター本体の電気代と原価の考え方は[3Dプリンターの電気代の記事](/articles/3d-printer-electricity-cost/)で解説しています。ワットチェッカーで測るときの注意と、積算した電力量から平均の電力を出す計算は、当サイトと同じ運営者のサイト「おうちクラウド Lab」の[5年間の総額の「電気代の出し方」](https://ouchicloudlab.github.io/sogaku/#denkidai)で説明しています（自宅サーバー向けですが、計算は同じです）。
 
 ## 保管方法の選び方
 
