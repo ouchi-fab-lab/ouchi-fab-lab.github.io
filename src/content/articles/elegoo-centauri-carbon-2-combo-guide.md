@@ -28,7 +28,7 @@ products:
       amazon: "B0GYYL7PP8"
       rakuten: ""
   - name: Bambu Lab P2S Combo（AMS 2 Pro付き）
-    price: "¥116,000前後"
+    price: "通常¥138,000（12/25は¥116,000）"
     rating: 4.4
     spec: "造形256×256×256mm／最大600mm/s・加速度20,000mm/s²／ノズル300℃（硬化鋼）・ベッド110℃／密閉型CoreXY／AMS 2 Pro（乾燥機能付き）付属（メーカー公開値）"
     pros: ["AMS 2 Proに乾燥機能があり、増設すると商品ページの表記で最大20色まで拡張できる", "PLA時の定常時消費電力（200W）をメーカーが公開している", "メーカー直営（Bambu Japan）の出品"]
@@ -37,7 +37,7 @@ products:
       amazon: "B0FT818HCH"
       rakuten: ""
   - name: Bambu Lab A1 mini
-    price: "¥27,000前後（Amazon.co.jpの確認時点の表示）"
+    price: "通常¥29,800（12/25は¥27,000）"
     rating: 4.3
     spec: "造形180×180×180mm／最大500mm/s・加速度10,000mm/s²／ノズル300℃・ベッド80℃／開放型ベッドスリンガー／本体347×315×365mm・5.5kg（メーカー公開値）"
     pros: ["PLA・PETGの小物を単色で作るなら、開放型の小型機で本体価格を抑えられる", "PLAの平均消費電力80Wとメーカーが公開している", "本体5.5kgで、机の上に置きやすい"]

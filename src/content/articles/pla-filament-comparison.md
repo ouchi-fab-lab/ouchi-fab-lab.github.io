@@ -46,7 +46,7 @@ products:
       amazon: "B07RSQQSMQ"
       rakuten: ""
   - name: Bambu Lab PLA ベーシック 1kg スプールなし（ジェードホワイト）
-    price: "¥1,900前後"
+    price: "公式ストア通常¥2,400（12/25も同じ）"
     rating: 4.1
     spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・スプールなし（詰め替え用）（メーカー公開値）／g単価の目安 約1.9円"
     pros: ["スプール付きと同じ材料で、g単価は約1.85円と約0.4円安い", "RFIDタグ内蔵で、AMSが材料の種類と色を読み取れる", "販売元はBambu Japan"]
@@ -55,7 +55,7 @@ products:
       amazon: "B0DHJNK98H"
       rakuten: ""
   - name: Bambu Lab PLA ベーシック 1kg 再利用可能スプール付き（ブラック）
-    price: "¥2,300前後"
+    price: "公式ストア通常¥2,900（12/25も同じ）"
     rating: 4.2
     spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・再利用可能スプール付き（メーカー公開値）／g単価の目安 約2.3円"
     pros: ["Bambu Lab純正で、本体側の材料設定を選びやすい", "プラスチック製スプールでAMSにそのまま入れられる", "1本目に買えば、以降はスプールなしの詰め替えでg単価を下げられる"]
@@ -64,7 +64,7 @@ products:
       amazon: "B0CGR29R63"
       rakuten: ""
   - name: Creality Hyper PLA RFID 1.75mm 1kg（ホワイト）
-    price: "¥2,800前後"
+    price: "通常¥3,650（12/25は¥2,848・白は在庫切れ）"
     rating: 3.8
     spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応／30〜600mm/sの高速造形対応をうたう（販売ページ表記）／g単価の目安 約2.8円"
     pros: ["CrealityのCFSがRFIDで材料を自動認識し、設定を自動で適用する（CFSが必要）", "高速造形に対応するとメーカーが説明している", "販売元はCreality公式ストア"]
@@ -99,7 +99,7 @@ chart:
       value: 142
       display: "約142円"
       highlight: false
-  caption: "同じ50gの作品でも、材料費は約76円から約142円まで、2倍近い差が出ます。ただし1作品あたりの差は最大でも約66円で、純正品のRFIDによる自動認識や設定の手軽さに価値を感じるかどうかで選ぶのが現実的です。"
+  caption: "同じ50gの作品でも、材料費は約76円から約142円まで、2倍近い差が出ます。ただし1作品あたりの差は最大でも約66円で、純正品のRFIDによる自動認識や設定の手軽さに価値を感じるかどうかで選ぶのが現実的です。値段が変わると順位は入れ替わります。12/25の公式ストアでは、Bambu PLA ベーシックのスプール付きが¥2,900、Creality Hyper PLA RFIDが¥2,848（通常¥3,650）で、Bambuのほうがわずかに高くなります。"
   note: "※g単価＝2026年12月1日時点のAmazon.co.jpの表示価格÷1,000g。材料費＝50g×g単価の試算で、失敗した造形やパージ（多色の切り替えで捨てる分）は含めていません。"
 quickPicks:
   - label: 材料費を抑えたい
@@ -119,7 +119,7 @@ flow:
     q2: { q: "使っている多色ユニットは？", options: [{ label: "Bambu LabのAMS", next: r_bambu }, { label: "CrealityのCFS", next: r_creality }] }
     q3: { q: "割れにくさが欲しい部品を作る？", yes: r_plus, no: r_cheap }
     r_bambu: { result: "Bambu Lab PLA ベーシック", product: [6, 5], text: "1本目はスプール付き、2本目以降はスプールなしの詰め替えにするとg単価を下げられます。" }
-    r_creality: { result: "Creality Hyper PLA RFID", product: 7, text: "CFSがRFIDで材料を自動認識します。確認時点の価格では、g単価は7製品で最も高い約2.85円です。" }
+    r_creality: { result: "Creality Hyper PLA RFID", product: 7, text: "CFSがRFIDで材料を自動認識します。確認時点の価格では、g単価は7製品で最も高い約2.85円です。12/25の公式ストアでは¥2,848（通常¥3,650）で、Bambuのスプール付き（¥2,900）とほぼ同じでした。" }
     r_plus: { result: "ELEGOO PLA Plus / eSUN PLA+", product: [3, 4], text: "PLA+はメーカーごとに配合が違い、共通の規格はありません。置物や小物なら通常のPLAで足りることが多いです。" }
     r_cheap: { result: "SUNLU PLA / ELEGOO PLA", product: [1, 2], text: "g単価は約1.52円（SUNLU）と約1.58円（ELEGOO PLA）。ELEGOOは段ボール製スプールで、AMSではアダプターが推奨されます。" }
   note: "※どの製品も直径1.75mmです。本体が対応する径を先に確かめてください。"
@@ -189,7 +189,7 @@ RFIDの無いフィラメントも、本体の画面やスライサー（造形�
 | Bambu PLA ベーシック（スプール付き） | ¥2,300前後 | 約2.27円/g | 1.75mm±0.03mm | 再利用可能スプール | あり（AMS） |
 | Creality Hyper PLA RFID | ¥2,800前後 | 約2.85円/g | 1.75mm±0.03mm | 記載を確認できず | あり（CFS） |
 
-※g単価は2026年12月1日時点のAmazon.co.jpの表示価格（例：SUNLU ¥1,519÷1,000g＝1.519円）から計算し、小数第2位に丸めています。同じ製品でも色によって価格が異なります。直径・公差・スプールの種類は販売ページとメーカーの表記です。
+※g単価は2026年12月1日時点のAmazon.co.jpの表示価格（例：SUNLU ¥1,519÷1,000g＝1.519円）から計算し、小数第2位に丸めています。同じ製品でも色によって価格が異なります。直径・公差・スプールの種類は販売ページとメーカーの表記です。値段が変わると順位は入れ替わります。12/25の公式ストアの価格は、Bambu PLA ベーシックがスプール付き¥2,900・詰め替え¥2,400、Creality Hyper PLA RFIDが¥2,848（通常¥3,650。白は在庫切れ）でした。
 
 ### 50gの作品あたりの材料費
 
