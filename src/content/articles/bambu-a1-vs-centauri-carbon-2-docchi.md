@@ -3,7 +3,7 @@ title: Bambu Lab A1 と ELEGOO Centauri Carbon 2 はどっち？開放型と密�
 slug: bambu-a1-vs-centauri-carbon-2-docchi
 description: 同じ256mm角を造形できるBambu Lab A1とELEGOO Centauri Carbon 2。開放型と密閉型の違いを、動作時に必要な奥行き、重さ、ABS・ASAへの対応、多色ユニットを付けたときの寸法、消費電力の公開状況で比べ、どっちを選ぶかを整理します。
 date: 2026-12-16
-updated: 2026-12-23
+updated: 2026-12-25
 category: 3d-printers
 type: comparison
 tags: [Bambu Lab, A1, ELEGOO, Centauri Carbon 2, 比較]
@@ -65,7 +65,7 @@ flow:
     q3: { q: "最初から4色で造形したい？", yes: r_a1c, no: r_a1 }
     q4: { q: "最初から4色で造形したい？", yes: r_cc2c, no: r_cc2 }
     r_a1: { result: "Bambu Lab A1", product: 1, text: "PLA・PETG・TPUが中心なら候補です。多色は後からAMS liteを追加できます。" }
-    r_a1c: { result: "Bambu Lab A1 Combo", product: 3, text: "AMS liteを横に置くため、幅680mmも必要です。" }
+    r_a1c: { result: "Bambu Lab A1 Combo", product: 3, text: "AMS liteを横に置くため、幅680mm・高さ620mmも必要です。" }
     r_cc2: { result: "ELEGOO Centauri Carbon 2", product: 2, text: "密閉型で、ベッドは本体の中で動きます。ABS・ASAを使うときは、フィルターがあっても換気してください。大きなABSの部品を作る予定なら、庫内を加熱できる機種とも比べてください（CC2の公式仕様にヒーターの記載は見当たりません）。" }
     r_cc2c: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "幅500×奥行480×高さ743mm。上に棚がある場所では高さに注意してください。大きなABSの部品を作る予定なら、庫内を加熱できる機種とも比べてください（CC2の公式仕様にヒーターの記載は見当たりません）。" }
   note: "※メーカー公開値をもとにした分け方です。"
@@ -170,11 +170,11 @@ PLAとPETGしか使わないなら、密閉型は必須ではありません。�
 | A1＋AMS lite | 680mm | 約695mm（動作時） | 620mm（チューブ含む） |
 | Centauri Carbon 2 Combo | 500mm | 480mm | 743mm |
 
-A1は横に、Centauri Carbon 2は上に伸びます。**横に余裕がないならCentauri Carbon 2、上に棚があるならA1**が置きやすい形です。
+A1は横に、Centauri Carbon 2は上に伸びます。**横に余裕がないならCentauri Carbon 2、上の棚まで62cmより余裕があるならA1**が置きやすい形です。
 
 A1は、単体を買ってからAMS liteを追加できます。Centauri Carbon 2も、公式ストアではCANVASが別売りと表記されていますが、後付けの条件は購入前にメーカーの案内で確かめてください。CANVASの内容と、単体とComboの価格差は[Centauri Carbon 2 Combo の仕様の読み方](/articles/elegoo-centauri-carbon-2-combo-guide/)で整理しています。
 
-どちらも、色を替えるたびに材料を捨てます。色数が多い作品ほど材料と時間が増える点は同じです。詳しくは[多色印刷できる3Dプリンターの比較](/articles/multicolor-3d-printer-comparison/)で扱っています。
+どちらも、色を替えるたびに材料を捨てます。柔らかいTPUは、AMS liteにもCANVASにも通せません。色数が多い作品ほど材料と時間が増える点は同じです。詳しくは[多色印刷できる3Dプリンターの比較](/articles/multicolor-3d-printer-comparison/)で扱っています。
 
 ## 違い5：電気代を見積もれるのはA1
 

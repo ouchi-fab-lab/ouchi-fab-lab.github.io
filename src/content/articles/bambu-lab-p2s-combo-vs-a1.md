@@ -166,7 +166,7 @@ P2Sの公式ページは「50℃チャンバー」と表記しています。た
 
 ### 材料の対応範囲
 
-P2Sの仕様ページに並ぶ対応フィラメントは、PLA・PETG・ABS・ASA・TPU・PET・PA・PC・PVAに加え、PLA-CF・PETG-CF・ABS-GF・ASA-CF・PA6-CF・PA6-GF・PAHT-CF・PPA-CF・PET-CFなどのカーボン・ガラス繊維入りの材料です。ノズルとエクストルーダーのギアは硬化鋼で、繊維入りの材料のために作られていると説明されています。
+P2Sの仕様ページに並ぶ対応フィラメントは、PLA・PETG・ABS・ASA・TPU・PET・PA・PC・PVAに加え、PLA-CF・PETG-CF・ABS-GF・ASA-CF・PA6-CF・PA6-GF・PAHT-CF・PPA-CF・PET-CFなどのカーボン・ガラス繊維入りの材料です。ノズルとエクストルーダーのギアは硬化鋼で、繊維入りの材料のために作られていると説明されています。柔らかいTPUは、AMSを通せない物があります。通せる種類は、メーカーの対応表で確かめてください。
 
 A1の仕様ページでは、PLA・PETG・TPU・PVAが「Ideal」で、ABS・ASA・PC・PA・PET・カーボン／ガラス繊維入りは「Not Recommended」です。**対応材料の差は、そのまま「開放型か密閉型か」の差**として読めます。材料ごとの特徴は[PETG・ABS・ASA・TPUフィラメントの違い](/articles/3d-printer-filament-petg-abs-asa-tpu/)で整理しています。
 
