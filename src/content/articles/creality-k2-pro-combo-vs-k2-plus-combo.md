@@ -3,7 +3,7 @@ title: Creality K2 Pro Combo と K2 Plus Combo の違い｜300mm角と350mm角�
 slug: creality-k2-pro-combo-vs-k2-plus-combo
 description: Creality K2 Pro Combo と K2 Plus Combo を、造形サイズ・ノズル／ベッド温度・加速度・フィルター・重さ・CFS・価格差の公式公開値で比較。体積あたりの価格と、差額6万円を材料費に換算した目安から選び方を整理します。
 date: 2026-12-03
-updated: 2026-12-23
+updated: 2026-12-24
 priceCheckedOn: "2026年12月3日"
 category: 3d-printers
 type: comparison
@@ -138,6 +138,8 @@ Creality公式サイトのK2シリーズの比較表（K2 Plus・K2 Pro・K2を�
 :::
 
 作りたいものの目安は、[大型3Dプリンターの比較](/articles/large-3d-printer-comparison/)の表が参考になります。一番大きい部品が280mm以下ならK2 Proの300mm角で足り、330mm前後（ヘルメットなど）の部品を一体で作るなら350mm角が候補です。ブリムやサポート材の分として、部品の寸法にひと回りの余裕を見込んでください。
+
+300mm角で足りるか迷うときは、[3Dプリンターに入るサイズの計算（無料・同じ運営者）](https://keisan-kobo.github.io/tools/3d-print-size/)に部品の寸法を入れて確かめられます。
 
 <!-- FIGURE -->
 
