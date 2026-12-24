@@ -50,7 +50,7 @@ products:
     rating: 4.1
     spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・再利用可能スプール付き（メーカー公開値）"
     pros: ["Bambu Lab純正で、本体側の材料設定を選びやすい", "RFID対応で、AMS系の多色ユニットが種類と色を自動で読み取れる", "販売元がBambu Japanで、本体と同じ窓口で購入できる"]
-    cons: ["g単価は約2.3円で汎用品より高め", "Bambu Lab以外の本体ではRFIDの利点がない"]
+    cons: ["g単価は公式ストアの価格で約2.9円（11/30のAmazonでは約2.3円）で、汎用品より高め", "Bambu Lab以外の本体ではRFIDの利点がない"]
     affiliate:
       amazon: "B0CGR29R63"
       rakuten: ""

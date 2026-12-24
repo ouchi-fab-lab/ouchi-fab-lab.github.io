@@ -48,8 +48,8 @@ products:
   - name: Bambu Lab PLA ベーシック 1kg スプールなし（ジェードホワイト）
     price: "公式ストア通常¥2,400（12/25も同じ）"
     rating: 4.1
-    spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・スプールなし（詰め替え用）（メーカー公開値）／g単価の目安 約1.9円"
-    pros: ["スプール付きと同じ材料で、g単価は約1.85円と約0.4円安い", "RFIDタグ内蔵で、AMSが材料の種類と色を読み取れる", "販売元はBambu Japan"]
+    spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・スプールなし（詰め替え用）（メーカー公開値）／g単価の目安 約1.9円（12/1のAmazon。公式ストアは約2.4円）"
+    pros: ["スプール付きと同じ材料で、g単価は約0.4〜0.5円安い", "RFIDタグ内蔵で、AMSが材料の種類と色を読み取れる", "販売元はBambu Japan"]
     cons: ["使う前に再利用可能スプール（別途）への装着が必要", "Bambu Lab以外の本体ではRFIDの利点がない"]
     affiliate:
       amazon: "B0DHJNK98H"
@@ -57,9 +57,9 @@ products:
   - name: Bambu Lab PLA ベーシック 1kg 再利用可能スプール付き（ブラック）
     price: "公式ストア通常¥2,900（12/25も同じ）"
     rating: 4.2
-    spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・再利用可能スプール付き（メーカー公開値）／g単価の目安 約2.3円"
+    spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応・再利用可能スプール付き（メーカー公開値）／g単価の目安 約2.3円（12/1のAmazon。公式ストアは約2.9円）"
     pros: ["Bambu Lab純正で、本体側の材料設定を選びやすい", "プラスチック製スプールでAMSにそのまま入れられる", "1本目に買えば、以降はスプールなしの詰め替えでg単価を下げられる"]
-    cons: ["g単価は約2.27円で、汎用品より高め", "Bambu Lab以外の本体では純正の利点が小さい"]
+    cons: ["g単価は約2.27円（12/1のAmazon）で、汎用品より高め", "Bambu Lab以外の本体では純正の利点が小さい"]
     affiliate:
       amazon: "B0CGR29R63"
       rakuten: ""
@@ -68,7 +68,7 @@ products:
     rating: 3.8
     spec: "PLA／直径1.75mm±0.03mm／1kg・RFID対応／30〜600mm/sの高速造形対応をうたう（販売ページ表記）／g単価の目安 約2.8円"
     pros: ["CrealityのCFSがRFIDで材料を自動認識し、設定を自動で適用する（CFSが必要）", "高速造形に対応するとメーカーが説明している", "販売元はCreality公式ストア"]
-    cons: ["7製品で最もg単価が高い（約2.85円）", "RFIDの利点はCreality CFSと組み合わせたときに限られる"]
+    cons: ["12/1のAmazonの価格では、7製品で最もg単価が高い（約2.85円）", "RFIDの利点はCreality CFSと組み合わせたときに限られる"]
     affiliate:
       amazon: "B0DHX9HJ25"
       rakuten: ""
