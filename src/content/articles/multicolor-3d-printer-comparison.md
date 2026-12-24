@@ -3,7 +3,7 @@ title: 多色印刷できる3Dプリンターおすすめ比較｜AMS・CFS・�
 slug: multicolor-3d-printer-comparison
 description: 多色印刷に対応した3Dプリンター6機種を、多色ユニットの方式（AMS lite・AMS 2 Pro・CFS・IFS・CANVAS）、色数、単体とComboの価格差、色替えで捨てる材料（パージ）を含めた1作品の原価で比較します。
 date: 2026-12-01
-updated: 2026-12-24
+updated: 2026-12-25
 priceCheckedOn: "2026年12月1日"
 category: 3d-printers
 type: comparison
@@ -103,9 +103,9 @@ flow:
     q3: { q: "いちばん近いのは？", options: [{ label: "小物中心で、まず安く試したい", next: r_mini }, { label: "多色ユニットを別に置きたくない", next: r_ad5x }, { label: "25cm角クラスで、PLA中心", next: r_a1 }] }
     q4: { q: "いちばん近いのは？", options: [{ label: "予算は7万円前後", next: r_cc2 }, { label: "将来5色以上に増やしたい・乾燥も多色ユニットで", next: r_p2s }, { label: "30cm角の大物を多色で作りたい", next: r_k2 }] }
     r_none: { label: "この使い方なら", result: "多色ユニットは不要です", text: "差額の1.2万〜3.6万円で、フィラメントを数本〜十数本買えます。A1 mini・A1は後からAMS liteを追加できます。" }
-    r_mini: { result: "Bambu Lab A1 mini Combo", product: 1, text: "4色で、本体とAMS liteの電力の公開値もそろっています。価格は変わるため、商品ページで予算に入るか確かめてください。" }
-    r_ad5x: { result: "FLASHFORGE AD5X", product: 3, text: "多色ユニット（IFS）が本体と一体。日本正規代理店の出品です。" }
-    r_a1: { result: "Bambu Lab A1 Combo", product: 2, text: "A1 mini Comboと同じAMS liteで、造形サイズが256mm角と大きくなります。" }
+    r_mini: { result: "Bambu Lab A1 mini Combo", product: 1, text: "4色で、本体とAMS liteの電力の公開値もそろっています。価格は変わるため、商品ページで予算に入るか確かめてください。AMS liteを横に置くと、幅612mm・高さ483mm（チューブを含む）、動かすには奥行き約390mmが要ります。" }
+    r_ad5x: { result: "FLASHFORGE AD5X", product: 3, text: "多色ユニット（IFS）が本体と一体。日本正規代理店の出品です。説明書は、本体の前後左右に20cm以上の間隔を空けるよう求めています。スプールを掛ける場所も見てください。" }
+    r_a1: { result: "Bambu Lab A1 Combo", product: 2, text: "A1 mini Comboと同じAMS liteで、造形サイズが256mm角と大きくなります。AMS liteを横に置くと、幅680mm・高さ620mm（チューブを含む）、動かすには奥行き約695mmが要ります。" }
     r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "密閉型CoreXYで4色。単体との差額は約1.2万円です。TPUはCANVASを通した印刷に対応していません。" }
     r_p2s: { result: "Bambu Lab P2S Combo", product: 5, text: "AMS 2 Proは増設でき、乾燥機能付き。単体との差額は約3.6万円です。" }
     r_k2: { result: "Creality K2 Pro Combo", product: 6, text: "300mm角とチャンバー加熱。CFSを最大4台つなぐと16色まで増やせます。" }
@@ -229,7 +229,7 @@ flow:
 | こんな人 | 候補 | 理由 |
 |---|---|---|
 | まず安く多色を試したい、作るのは小物 | A1 mini Combo | 4色。電力の公開値もそろっている（2026年12月1日の表示は約47,000円） |
-| 多色ユニットを別に置きたくない | AD5X | IFSが本体と一体。日本正規代理店の出品 |
+| 多色ユニットを別に置きたくない | AD5X | IFSが本体と一体。日本正規代理店の出品。説明書は、本体の前後左右に20cm以上の間隔を空けるよう求めています。スプールを掛ける場所も見てください。 |
 | 25cm角クラスを4色で、PLA中心 | A1 Combo | A1 mini Comboと同じAMS liteで造形サイズが大きい |
 | ABS・ASAも使いたい、予算7万円前後 | Centauri Carbon 2 Combo | 密閉型CoreXYで、単体との差額も約1.2万円 |
 | 将来5色以上に増やしたい、乾燥も多色ユニットで | P2S Combo | AMS 2 Proは増設でき、乾燥機能付き |
@@ -246,7 +246,7 @@ flow:
 **捨て材の置き場を考えていない。** パージした材料は、本体の後ろや横から塊として出てくる機種があります。排出口の周りに物を置かない、受け皿を用意するなど、メーカーの案内に沿って準備しておきましょう。
 
 :::warning 高温部と換気の注意
-**安全面を後回しにする。** ノズルやヒートベッドは造形中と停止直後に高温になります。多色造形は長時間になりやすいので、機械から離れる場合の扱いはメーカーの注意事項に従ってください。本体と多色ユニットは子どもやペットの手が届かない場所に置き、ABS・ASAなど臭いや揮発性有機化合物（VOC）が出る材料を使うときは、密閉型・フィルター付きの機種でも換気のよい場所で使いましょう。
+**安全面を後回しにする。** ノズルやヒートベッドは造形中と停止直後に高温になります。多色造形は長時間になりやすいです。当サイトは、就寝中や外出中は動かさないことをおすすめします（近くの機種の説明書や安全の指針に、動作中は離れないよう書かれた物があります）。お使いの機種の説明書の指示を優先してください。本体と多色ユニットは子どもやペットの手が届かない場所に置き、ABS・ASAなど臭いや揮発性有機化合物（VOC）が出る材料を使うときは、密閉型・フィルター付きの機種でも換気のよい場所で使いましょう。
 :::
 
 ## 多色ユニットを買わなくてよいケース
