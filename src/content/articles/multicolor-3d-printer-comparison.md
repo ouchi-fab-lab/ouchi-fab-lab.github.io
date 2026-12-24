@@ -3,7 +3,7 @@ title: 多色印刷できる3Dプリンターおすすめ比較｜AMS・CFS・�
 slug: multicolor-3d-printer-comparison
 description: 多色印刷に対応した3Dプリンター6機種を、多色ユニットの方式（AMS lite・AMS 2 Pro・CFS・IFS・CANVAS）、色数、単体とComboの価格差、色替えで捨てる材料（パージ）を含めた1作品の原価で比較します。
 date: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: 3d-printers
 type: comparison
@@ -13,7 +13,7 @@ products:
     price: "¥47,000前後"
     rating: 4.3
     spec: "造形180×180×180mm／AMS lite（4色）付属／ノズル300℃・ベッド80℃／開放型ベッドスリンガー（メーカー公開値）"
-    pros: ["6機種の中で最も安く、5万円以下で4色の多色造形を始められる", "PLAの平均消費電力80W、AMS liteの動作時3.69Wとメーカーが公開しており、電気代を計算しやすい", "単体（¥27,000前後）との差は約2万円で、多色ユニット分の上乗せが比較的小さい"]
+    pros: ["4色の多色ユニット（AMS lite）が付く（2026年12月1日の表示は約47,000円で、6機種の中で最も安い表示でした）", "PLAの平均消費電力80W、AMS liteの動作時3.69Wとメーカーが公開しており、電気代を計算しやすい", "単体（¥27,000前後）との差は約2万円で、多色ユニット分の上乗せが比較的小さい"]
     cons: ["造形サイズは18cm角までで、大きな多色モデルは分割が必要", "AMS liteは4色までで、複数台をつないで色数を増やす使い方には対応しない"]
     affiliate:
       amazon: "B0CRYZWJLG"
@@ -87,7 +87,7 @@ chart:
 quickPicks:
   - label: まず安く多色を試したい
     product: 1
-    reason: 確認時点の価格では6機種で最も安く、5万円以下で4色の多色造形を始められる
+    reason: 4色の多色ユニット（AMS lite）が付き、電力の公開値もそろっている（2026年12月1日の表示は約47,000円）
   - label: ABS・ASAも使いたい・予算7万円前後
     product: 4
     reason: 密閉型CoreXYで4色。単体との差額も約1.2万円と小さい
@@ -103,7 +103,7 @@ flow:
     q3: { q: "いちばん近いのは？", options: [{ label: "小物中心で、まず安く試したい", next: r_mini }, { label: "多色ユニットを別に置きたくない", next: r_ad5x }, { label: "25cm角クラスで、PLA中心", next: r_a1 }] }
     q4: { q: "いちばん近いのは？", options: [{ label: "予算は7万円前後", next: r_cc2 }, { label: "将来5色以上に増やしたい・乾燥も多色ユニットで", next: r_p2s }, { label: "30cm角の大物を多色で作りたい", next: r_k2 }] }
     r_none: { label: "この使い方なら", result: "多色ユニットは不要です", text: "差額の1.2万〜3.6万円で、フィラメントを数本〜十数本買えます。A1 mini・A1は後からAMS liteを追加できます。" }
-    r_mini: { result: "Bambu Lab A1 mini Combo", product: 1, text: "5万円以下で4色。本体とAMS liteの電力の公開値もそろっています。" }
+    r_mini: { result: "Bambu Lab A1 mini Combo", product: 1, text: "4色で、本体とAMS liteの電力の公開値もそろっています。価格は変わるため、商品ページで予算に入るか確かめてください。" }
     r_ad5x: { result: "FLASHFORGE AD5X", product: 3, text: "多色ユニット（IFS）が本体と一体。日本正規代理店の出品です。" }
     r_a1: { result: "Bambu Lab A1 Combo", product: 2, text: "A1 mini Comboと同じAMS liteで、造形サイズが256mm角と大きくなります。" }
     r_cc2: { result: "ELEGOO Centauri Carbon 2 Combo", product: 4, text: "密閉型CoreXYで4色。単体との差額は約1.2万円です。TPUはCANVASを通した印刷に対応していません。" }
@@ -180,7 +180,7 @@ flow:
 
 ※サイズ・温度はメーカー公開値。最大速度は条件付きの上限で、実際の造形時間はモデルと設定で変わります。AD5Xは造形速度の最大を300mm/s、移動速度の最大を600mm/sと分けて公開しています。
 
-多色対応の機種は、開放型で5〜6万円台（A1 mini Combo・AD5X。A1 Comboは価格の変動が大きい）と、密閉型で7万円前後〜12万円前後（Centauri Carbon 2 Combo・P2S Combo・K2 Pro Combo）の2つの価格帯に分かれます。PLAやPETGで多色の小物を作るなら前者、ABS・ASAの多色造形や、より大きな造形サイズが必要なら後者が候補です。
+2026年12月1日の表示価格では、多色対応の機種は、開放型で5〜6万円台（A1 mini Combo・AD5X。A1 Comboは価格の変動が大きい）と、密閉型で7万円前後〜12万円前後（Centauri Carbon 2 Combo・P2S Combo・K2 Pro Combo）の2つの価格帯に分かれていました。PLAやPETGで多色の小物を作るなら前者、ABS・ASAの多色造形や、より大きな造形サイズが必要なら後者が候補です。
 
 <!-- FIGURE -->
 
@@ -228,7 +228,7 @@ flow:
 
 | こんな人 | 候補 | 理由 |
 |---|---|---|
-| まず安く多色を試したい、作るのは小物 | A1 mini Combo | 5万円以下で4色。電力の公開値もそろっている |
+| まず安く多色を試したい、作るのは小物 | A1 mini Combo | 4色。電力の公開値もそろっている（2026年12月1日の表示は約47,000円） |
 | 多色ユニットを別に置きたくない | AD5X | IFSが本体と一体。日本正規代理店の出品 |
 | 25cm角クラスを4色で、PLA中心 | A1 Combo | A1 mini Comboと同じAMS liteで造形サイズが大きい |
 | ABS・ASAも使いたい、予算7万円前後 | Centauri Carbon 2 Combo | 密閉型CoreXYで、単体との差額も約1.2万円 |

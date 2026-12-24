@@ -3,7 +3,7 @@ title: 密閉型3Dプリンターおすすめ比較｜ABS・ASAを使うなら�
 slug: enclosed-3d-printer-comparison
 description: ABS・ASAを使いたい人向けに、密閉型3Dプリンター6機種をチャンバー加熱の有無、フィルターの種類、ノズル・ベッド温度、設置寸法のメーカー公開値で比較。換気の考え方とABS造形時の電気代の目安も整理します。
 date: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: 3d-printers
 type: comparison
@@ -13,7 +13,7 @@ products:
     price: "¥56,000前後"
     rating: 4.3
     spec: "造形256×256×256mm／最大500mm/s（推奨250mm/s）・加速度20,000mm/s²／ノズル350℃・ベッド110℃／密閉型CoreXY／HEPA＋ヤシ殻活性炭の複合フィルター（メーカー公開値）"
-    pros: ["6機種の中で最も安く、密閉型CoreXYとHEPA＋活性炭のフィルターがそろう", "ELEGOO公式ストアのComboページではABS・ASAがPLA・PETGと並ぶ「最適」、単体ページでは「推奨」と、ページにより分類が異なる", "後から多色ユニット（CANVAS）を追加できる"]
+    pros: ["密閉型CoreXYとHEPA＋活性炭のフィルターがそろう（2026年12月1日の確認価格では6機種で最も安い表示でした）", "ELEGOO公式ストアのComboページではABS・ASAがPLA・PETGと並ぶ「最適」、単体ページでは「推奨」と、ページにより分類が異なる", "後から多色ユニット（CANVAS）を追加できる"]
     cons: ["チャンバーをヒーターで加熱する機能は仕様に記載がない", "定格消費電力（1,100W@220V／350W@110V）のみの公開で、平均消費電力は不明"]
     affiliate:
       amazon: "B0GYYL7PP8"
@@ -86,7 +86,7 @@ chart:
 quickPicks:
   - label: 6万円前後で始めたい
     product: 1
-    reason: 確認時点の価格では6機種で最も安く、密閉型CoreXYとHEPA＋活性炭のフィルターがそろう
+    reason: 密閉型CoreXYとHEPA＋活性炭のフィルターがそろう（2026年12月1日の確認価格では6機種で最も安い表示でした）
   - label: 大きなABS・ASAパーツを作りたい
     product: 3
     reason: チャンバーの能動加熱が65℃までと6機種で最も高い公開値で、造形サイズは350mm角
@@ -102,7 +102,7 @@ flow:
     q3: { q: "いちばん重視するのは？", options: [{ label: "価格（6万円前後）", next: r_cc2 }, { label: "フィルターと電力の公開値", next: r_p2s }, { label: "国内正規代理店のサポート", next: r_5mpro }] }
     q4: { q: "造形サイズと多色ユニットの組み合わせは？", options: [{ label: "350mm角・加熱65℃（多色ユニットは別売）", next: r_kobra }, { label: "300mm角・多色ユニット付き", next: r_k2pro }, { label: "350mm角・多色ユニット付き", next: r_k2plus }] }
     r_open: { label: "この使い方なら", result: "密閉型は必須ではありません", text: "開放型のA1 miniやA1は価格を抑えやすく、PLAの平均消費電力も公開されています。家庭用3Dプリンターの比較記事を参考にしてください。" }
-    r_cc2: { result: "ELEGOO Centauri Carbon 2", product: 1, text: "確認時点の価格では6機種で最も安く、密閉型CoreXYとHEPA＋活性炭のフィルターがそろいます。" }
+    r_cc2: { result: "ELEGOO Centauri Carbon 2", product: 1, text: "密閉型CoreXYとHEPA＋活性炭のフィルターがそろいます。2026年12月1日の確認価格（約56,000円、値引き中の可能性あり）では6機種で最も安い表示でした。" }
     r_p2s: { result: "P2S（リンクなし）／今買うなら Centauri Carbon 2", product: 1, text: "P2SはVOC（カーボン）＋粒子状物質のフィルターで、PLAの定常時の消費電力が公開されていますが、単体は確認時に在庫の表示がなく、リンクを載せていません。下のボタンは Centauri Carbon 2 です。" }
     r_5mpro: { result: "FLASHFORGE Adventurer 5M Pro", product: 2, text: "日本正規代理店の出品で、HEPA＋活性炭の内部・外部2系統の循環を備えます。" }
     r_kobra: { result: "ANYCUBIC Kobra S1 Max", product: 3, text: "チャンバーの能動加熱は最大65℃。多色造形には別売の多色ユニット（ACE 2 Pro）が必要です。" }
@@ -117,7 +117,7 @@ PLAで造形しているうちに、「車内に置くと変形する」「屋�
 
 この記事では、ABS・ASAを使う前提で、2026年12月1日時点でAmazon.co.jpでメーカー直営または正規代理店の出品を確認できた**密閉型3Dプリンター6機種**を比べます。見るのは、**チャンバー（造形室）の温度の保ち方、フィルターの種類、ノズル・ベッドの温度、設置寸法**です。あわせて、換気をどう確保するか、ABS造形で電気代がどのくらい変わるかも整理します。
 
-**迷ったら**、小〜中型のABS・ASAパーツなら[Centauri Carbon 2](#p-1)（約56,000円、2026年12月1日確認。値引き中の価格だった可能性があります）です。6機種で最も安く、HEPA＋活性炭のフィルターがあります。チャンバーをヒーターで温める機能が欲しい大きなパーツなら[Kobra S1 Max](#p-3)を見てください。
+**迷ったら**、小〜中型のABS・ASAパーツなら[Centauri Carbon 2](#p-1)（約56,000円、2026年12月1日確認。値引き中の価格だった可能性があります）です。その日の価格では6機種で最も安い表示でした。HEPA＋活性炭のフィルターがあります。チャンバーをヒーターで温める機能が欲しい大きなパーツなら[Kobra S1 Max](#p-3)を見てください。
 
 :::note
 機種全体の比較は[家庭用3Dプリンターのおすすめ比較](/articles/home-3d-printer-comparison/)で扱っているので、この記事は「密閉型をどう選ぶか」に絞ります。造形物の仕上がりは材料・設定・データでも変わるため、断定はしません。
