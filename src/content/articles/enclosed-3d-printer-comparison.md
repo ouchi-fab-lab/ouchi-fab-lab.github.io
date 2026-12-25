@@ -173,7 +173,7 @@ Kobra S1 Max に多色ユニット（ACE 2 Pro）を足す場合は、本体と�
 
 ※いずれもメーカー公開値。構造はすべてCoreXYです。価格の目安は、「通常」とあるものがメーカー公式（Adventurer 5M Proは代理店）の価格（12/25に確認）、ほかは2026年12月1日時点のAmazon.co.jpの表示を丸めた値です。
 
-Adventurer 5M Proのベッド最高温度は、FLASHFORGEの[日本公式サイト](https://flashforge.jp/product/adventurer5m-pro/)の110℃を載せています（2026年12月20日確認）。最大速度は条件付きの上限で、実際の造形時間はモデルと設定で変わります（比較一覧のスペック欄を参照）。
+Adventurer 5M Proのベッド最高温度は、FLASHFORGEの[日本公式サイト](https://flashforge.jp/product/adventurer5m-pro/)の110℃を載せています（2026年12月20日確認）。5Mと5M Proの違いは、[Adventurer 5Mと5M Proはどっち？](/articles/adventurer-5m-vs-5m-pro-docchi/)で比べています。最大速度は条件付きの上限で、実際の造形時間はモデルと設定で変わります（比較一覧のスペック欄を参照）。
 
 <!-- FIGURE -->
 
