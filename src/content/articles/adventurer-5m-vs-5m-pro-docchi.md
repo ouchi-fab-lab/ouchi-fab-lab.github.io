@@ -3,7 +3,7 @@ title: Adventurer 5Mと5M Proはどっち？ABSを使うか・囲いが要るか
 slug: adventurer-5m-vs-5m-pro-docchi
 description: FLASHFORGE Adventurer 5Mと5M Proの違いを日本公式サイトの仕様で比較。造形サイズと速度は同じで、違うのは密閉構造・フィルター・カメラ・使える材料・重さ・価格です。ABSやASAを使うか、囲いやフィルターが必要かで、どっちを選ぶかを整理します。
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 category: 3d-printers
 type: comparison
 priceCheckedOn: "2026年12月26日"
@@ -168,9 +168,9 @@ Proは本体の全面が囲われていて、HEPA13と活性炭の2層のフィ�
 
 5M Proを選ぶ理由になるのは、内部と外部の2系統のフィルターがあることと、日本正規代理店の出品を選べることです。5MとA1で迷っている方は「[初心者向け3Dプリンターの比較](/articles/beginner-3d-printer-under-50000/)」、Centauri Carbon 2については「[A1とCentauri Carbon 2の比較](/articles/bambu-a1-vs-centauri-carbon-2-docchi/)」もご覧ください。
 
-## 置き場所：周りに空ける間隔が違う（5Mは20cm、5M Proは35cm）
+## 置き場所：本体の大きさはほぼ同じ。周りの空きは説明書で確かめる
 
-2機種の幅と奥行きの差は2cm以内で、重さは3.8kg違います。取扱説明書（[5M](https://after-support.flashforge.jp/uploads/manual/Adventurer5M.pdf)・[5M Pro](https://after-support.flashforge.jp/uploads/manual/Adventurer5MPro.pdf)）は、前後左右に**5Mは20cm以上、5M Proは35cm以上**の間隔を求めています。本体と合わせると、5Mは幅約76×奥行約80cm、5M Proは幅約108×奥行約110cmの場所が要ります（当サイトの足し算）。
+2機種の幅と奥行きの差は2cm以内で、重さは3.8kg違います。本体のまわりにどれだけ空ける必要があるかは、機種で違うことがあります。お使いの機種の取扱説明書で必ず確かめてください。囲いのある5M Proも、扉の開け閉めや換気のための空きが要ります（当サイトの注意）。
 
 | | 5M | 5M Pro |
 |---|---|---|

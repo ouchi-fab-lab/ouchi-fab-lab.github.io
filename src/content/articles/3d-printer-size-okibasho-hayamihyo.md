@@ -3,7 +3,7 @@ title: 3Dプリンターのサイズと高さ早見表｜置き場所に要る�
 slug: 3d-printer-size-okibasho-hayamihyo
 description: 本体の高さ×幅×奥行きは、A1 miniが365×347×315mm、A1が430×465×410mm、P2Sが478×392×406mm。動かすときに要る奥行きは約390mm・約695mm・約506mm。家庭用3Dプリンター14機種の寸法をメーカー公式の値で並べ、奥行き45cm・60cmの棚や机、幅60cmのラックに入るかをまとめました。
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 priceCheckedOn: "2026年12月23日"
 category: beginners-guide
 type: guide
@@ -139,7 +139,7 @@ flow:
 
 - ※1 公式の製品ページは498×370×471mm、公式WikiのFAQは545.44×369.5×470.5mmです。表は大きいほうの幅にしました。
 - ※2 公式ストアは本体だけ470×423×456mm、スプールホルダーを付けると高さ680mm、CFS Lite 付きの Color Combo は876×423×550mmです（[公式ストア](https://store.creality.com/products/sparkx-i7-3d-printer)。サポートページは本体467×423×456mm・9.3kg）。CFS nano が付く Nano Combo の寸法は確認できていません。
-- ※4 日本の[販売ページ](https://apple-tree.co.jp/brand/flashforge/ad5x/)は10.8kg、日本語の[取扱説明書](https://after-support.flashforge.jp/uploads/manual/AD5X.pdf)は11.4kgです。
+- ※4 日本の[販売ページ](https://apple-tree.co.jp/brand/flashforge/ad5x/)の値（10.8kg）です。
 - ※3 K2 Plusは、公式ページによって32kgの表記もあります。
 
 ### 多色ユニットを付けると、幅と高さが変わる
@@ -204,13 +204,15 @@ A1の外付けスプールは、上の横棒に付けます（[公式WikiのFAQ]
 
 ## 置くときの注意：台・揺れ・換気・熱・そばを離れない
 
-:::warning メーカーと研究機関の注意
-- **台と揺れ**：清潔で安定した平らな作業台に置く（[A1 miniの安全ガイド](https://csm.bblcdn.com/hub/efded0e6114842a485d1bd660e6c4f99.pdf)、[P2Sの安全ガイド](https://csm.bblcdn.com/hub/c32b91204f0b45488c0b2036f8794792.pdf)）。振動が大きい場所や不安定な場所に置かない（[Centauri Carbon 2 Comboの説明書](https://elegoo-downloads.oss-us-west-1.aliyuncs.com/tutorials/Centauri%20Carbon%202%20Combo/Centauri%20Carbon%202%20Combo%20User%20Manual-English-V3.0.pdf)）
-- **換気**：換気のよい場所で使う（上の2つのBambu Labのガイド、[Adventurer 5Mの説明書](https://after-support.flashforge.jp/uploads/manual/Adventurer5M.pdf)）
-- **熱と火**：熱源や燃えやすい物の近くに置かない（[K2 Plusの説明書](https://wiki.creality.com/en/k2-flagship-series/k2-plus/user-manual)）。動作中と直後のノズル・ベッドに触らない
-- **電源**：P2S と A1 mini の安全ガイドは、延長コードやテーブルタップを重ねて使わないよう求めています（[P2S](https://csm.bblcdn.com/hub/c32b91204f0b45488c0b2036f8794792.pdf)・[A1 mini](https://csm.bblcdn.com/hub/efded0e6114842a485d1bd660e6c4f99.pdf)）
-- **子ども**：扱いは機種で違う。P2Sは子どもの使用を認めず手の届かない場所に、A1 miniは大人の付き添いを求めている。Centauri Carbon 2 Comboの説明書は、子どもがいそうな場所には適さないとしている。FLASHFORGE の Adventurer 5M・AD5X の説明書は、子どもだけで運転しないよう求めています。
-- **動作中に無人にしない**：UL（米国の安全研究機関）の関連組織がまとめた[大学向けの3Dプリンター安全指針](https://chemicalinsights.ul.org/wp-content/uploads/2023/05/UL-200B_1.pdf)は、火災の危険があるため無人で動かさないよう示しています。家庭向けの文書でも機種の説明書でもありませんが、当サイトも、就寝中や外出中は動かさないことをおすすめします。お使いの機種の説明書の指示を優先してください
+:::warning 置くときの注意（当サイトの注意と研究機関の指針）
+- **台と揺れ**：清潔で安定した平らな台に置き、振動の大きい場所や不安定な場所は避けてください
+- **換気**：換気のよい場所で使ってください
+- **熱と火**：熱源や燃えやすい物の近くに置かないでください。動作中と直後のノズル・ベッドに触らないでください
+- **電源**：延長コードやテーブルタップを重ねて使わないでください。電源の条件は、機種の説明書で確かめます
+- **子ども**：子どもだけで使わせず、手の届かない場所に置いてください。子どもの使用についての決まりは機種で違うので、説明書で確かめます
+- **動作中に無人にしない**：UL（米国の安全研究機関）の関連組織がまとめた[大学向けの3Dプリンター安全指針](https://chemicalinsights.ul.org/wp-content/uploads/2023/05/UL-200B_1.pdf)は、火災の危険があるため無人で動かさないよう示しています。家庭向けの文書ではありませんが、当サイトも、就寝中や外出中は動かさないことをおすすめします
+
+置く場所の条件（まわりの空き、室温、電源、子どもの使用など）は、**お使いの機種の取扱説明書で必ず確かめてください。** メーカーの取扱説明書は、この記事の出典にしていません。
 :::
 
 **押し入れ・クローゼット・扉つきの棚は、寸法が入っても向いているとは限りません。** 換気の条件を満たしにくく、熱もこもります。使用できる室温は機種で違い、安全ガイドや説明書では、A1 miniが15〜30℃、P2Sが10〜30℃、Adventurer 5Mが15〜30℃です。冬の冷えた部屋や夏の締め切った部屋は範囲を外れることがあります。
@@ -277,7 +279,7 @@ A. この記事で確認した公式資料では、開けたときの合計の�
 ### 出典（2026年12月23日確認）
 
 - Bambu Lab：[A1 mini仕様](https://bambulab.com/en/a1-mini/tech-specs)、[A1仕様](https://bambulab.com/en/a1/tech-specs)、[P2S仕様](https://bambulab.com/en/p2s/specs)、[A1 mini FAQ](https://wiki.bambulab.com/en/a1-mini/manual/faq)、[A1 FAQ](https://wiki.bambulab.com/en/a1/manual/faq)、[P2S FAQ](https://wiki.bambulab.com/en/p2s/manual/p2s-faq)、[AMS 2 Pro](https://jp.store.bambulab.com/products/ams-2-pro)
-- FLASHFORGE（日本）：[Adventurer 5M](https://flashforge.jp/product/adventurer5m/)、[5M Pro](https://flashforge.jp/product/adventurer5m-pro/)、[AD5X](https://apple-tree.co.jp/brand/flashforge/ad5x/)、[取扱説明書](https://after-support.flashforge.jp/manual/)
+- FLASHFORGE（日本）：[Adventurer 5M](https://flashforge.jp/product/adventurer5m/)、[5M Pro](https://flashforge.jp/product/adventurer5m-pro/)、[AD5X](https://apple-tree.co.jp/brand/flashforge/ad5x/)
 - ELEGOO：[Centauriシリーズの仕様比較表](https://wiki.elegoo.com/cc2c/elegoo_centauri_spec_comparison_tabs.xlsx)、[Neptune 4 Max](https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer)
 - Creality：[K2シリーズ](https://www.creality.com/products/k2-series)、[K2 Pro Combo（ストア）](https://store.creality.com/products/k2-pro-combo-3d-printer)、[K2 Plus Combo](https://www.creality.com/products/creality-k2-plus-cfs-combo)、[Ender-3 V3 Neo](https://www.creality.com/products/ender-3-v3-neo)、[同FAQ](https://wiki.creality.com/en/ender-series/ender-3-v3-neo/FAQ)、[SPARKX i7（ストア）](https://store.creality.com/products/sparkx-i7-3d-printer)
 - ANYCUBIC：[Kobra S1 Max](https://store.anycubic.com/products/kobra-s1-max-combo)、[Kobra 3 Max V2](https://store.anycubic.com/products/kobra-3-max-combo)
