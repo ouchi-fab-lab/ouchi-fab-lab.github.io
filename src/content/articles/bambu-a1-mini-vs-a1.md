@@ -3,7 +3,7 @@ title: Bambu Lab A1 mini と A1 の違い｜高さ・設置寸法・造形サイ
 slug: bambu-a1-mini-vs-a1
 description: A1 mini の本体は幅347×奥行315×高さ365mm、A1 は幅465×奥行410×高さ430mm。造形サイズ（180mm角と256mm角）、重さ、ベッドが動くときに必要な奥行き、価格、Comboとの違いをメーカー公開値で比べ、どちらを選ぶかを整理します。
 date: 2026-12-03
-updated: 2026-12-23
+updated: 2026-12-30
 priceCheckedOn: "2026年12月2日"
 category: 3d-printers
 type: comparison
@@ -78,7 +78,7 @@ flow:
     r_mini: { result: "Bambu Lab A1 mini", product: 1, text: "2機種で安く、設置スペースも小さい。多色は後からAMS liteを追加できます。" }
     r_minic: { result: "Bambu Lab A1 mini Combo", product: 3, text: "同じ日の表示価格で単体より約2万円高く、AMS lite付きで4色に対応します。" }
     r_a1: { result: "Bambu Lab A1", product: 2, text: "造形サイズは256mm角。動かすには奥行き約695mmが要ります（公式Wiki）。多色は後から追加できます。" }
-    r_a1c: { result: "Bambu Lab A1 Combo", product: 4, text: "256mm角で4色。公式ストアは12/25が¥61,000（通常¥68,800）です。Amazonは表示の変動が大きかったため、購入前に確認してください。" }
+    r_a1c: { result: "Bambu Lab A1 Combo", product: 4, text: "256mm角で4色。置き場所は幅680mm・高さ620mm・奥行き約695mmが目安です（公式Wiki）。公式ストアは12/25が¥61,000（通常¥68,800）です。Amazonは表示の変動が大きかったため、購入前に確認してください。" }
   note: "※ABS・ASAを使いたい場合は、どちらも推奨材料に入っていないため、密閉型の機種を検討してください。"
 ---
 
@@ -205,7 +205,7 @@ A1 miniもA1も、単体を買って後からAMS liteを追加できます。Com
 
 本体だけを見ると奥行きの差は約10cmですが、**動かすときは約30cmの差**になります。A1は、公式の案内どおり前後に余裕を取ると、奥行き60cmの棚や、壁に付けた奥行き60cmの机には収まりません。
 
-※出典はBambu Lab公式WikiのFAQ（[A1 mini](https://wiki.bambulab.com/en/a1-mini/manual/faq)・[A1](https://wiki.bambulab.com/en/a1/manual/faq)、2026年12月16日確認）。A1 miniの本体の幅は、仕様ページでは347mm、公式Wikiの図では358mmです。すき間が小さい場所に置くなら、大きいほうで考えてください。台の強さや換気まで含めた確認は[3Dプリンターの置き場所のチェックリスト](/articles/3d-printer-placement-checklist/)にまとめています。
+※出典はBambu Lab公式WikiのFAQ（[A1 mini](https://wiki.bambulab.com/en/a1-mini/manual/faq)・[A1](https://wiki.bambulab.com/en/a1/manual/faq)、2026年12月16日確認）。A1 miniの本体の幅は、仕様ページでは347mm、公式Wikiの図では358mmです。すき間が小さい場所に置くなら、大きいほうで考えてください。台の強さや換気まで含めた確認は[3Dプリンターの置き場所のチェックリスト](/articles/3d-printer-placement-checklist/)に、ほかの機種も含めた大きさと高さは[3Dプリンターのサイズと高さ早見表](/articles/3d-printer-size-okibasho-hayamihyo/)にまとめています。
 
 静音性は、Amazon.co.jpの商品名でどちらも「静音設計（＜48dB）」と表記されています。同じ表記なので、騒音は2機種の選択理由になりにくいと考えられます。
 
@@ -268,7 +268,7 @@ Bambu Lab公式Wikiの「Printer and AMS power parameters」では、PLAを造�
 **スプールとAMS liteの置き場を考えていない。** AMS liteは本体の横に置く構成です。公式Wikiの図では、本体と合わせた幅がA1 miniで612mm、A1で680mmです。Comboを買う前に、設置場所の幅を測ってください。
 
 :::warning 安全上の注意
-ノズルとヒートベッドは造形中と停止直後に高温になります。素手で触らず、造形中に手や髪、袖を近づけないでください。子どもやペットの手が届かない場所に置き、当サイトは、就寝中や外出中は動かさないことをおすすめします（近くの機種の説明書や安全の指針に、動作中は離れないよう書かれた物があります）。お使いの機種の説明書の指示を優先してください。2機種は開放型で、フィルターを備えた密閉構造ではありません。PLAでも造形中は換気のよい場所で使い、ABS・ASAなど臭いやVOCが出る材料は、メーカーが推奨していないため使わないでください。
+ノズルとヒートベッドは造形中と停止直後に高温になります。素手で触らず、造形中に手や髪、袖を近づけないでください。子どもやペットの手が届かない場所に置き、当サイトは、就寝中や外出中は動かさないことをおすすめします（当サイトの注意）。お使いの機種の取扱説明書も必ず確かめてください。公式の推奨室温は10〜30℃で、冬の暖房のない部屋や、夏の締め切った部屋では外れることがあります。2機種は開放型で、フィルターを備えた密閉構造ではありません。PLAでも造形中は換気のよい場所で使い、ABS・ASAなど臭いやVOCが出る材料は、メーカーが推奨していないため使わないでください。
 :::
 
 ## どちらも買わなくてよいケース
